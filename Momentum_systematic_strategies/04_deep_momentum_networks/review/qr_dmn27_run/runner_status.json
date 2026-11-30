@@ -1,0 +1,11 @@
+{
+  "state": "completed",
+  "timestamp_utc": "2026-11-30T03:58:01.251593+00:00",
+  "exit_code": 0,
+  "checkpoints": 3,
+  "seeds": [
+    42,
+    101,
+    202
+  ]
+}

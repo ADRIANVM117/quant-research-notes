@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "C:\Users\avazq\OneDrive\Escritorio\cienciadatos\portafolio\quant-research-notes\Momentum_systematic_strategies\04_deep_momentum_networks\review\run_qr_dmn26.py", line 199, in main
+    prediction, coefficient = forecast(train, test, features)
+                              ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\avazq\OneDrive\Escritorio\cienciadatos\portafolio\quant-research-notes\Momentum_systematic_strategies\04_deep_momentum_networks\review\run_qr_dmn26.py", line 131, in forecast
+    mean = train[features].mean()
+           ~~~~~^^^^^^^^^^
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 4113, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\indexes\base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\indexes\base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['residual_momentum_126'] not in index"

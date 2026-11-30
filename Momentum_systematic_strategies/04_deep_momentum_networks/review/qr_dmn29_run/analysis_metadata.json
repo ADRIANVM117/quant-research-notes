@@ -1,0 +1,51 @@
+{
+  "analysis": "QR-DMN-29: XLF downside-risk forecast from own state, SPY context and pre-specified bond relative momentum",
+  "dataset_version": "dmn_historical_2010_v1",
+  "panel_hashes": {
+    "main_adjusted_close.parquet": "468a589340512c23aa311816848564f9e1b1ef4a23fca4f374224a0e6d986c9a",
+    "main_simple_returns.parquet": "a424c58e6d30943905e74b693bc4b7848924c74d21ca4eb2b17b3a3739827293",
+    "main_log_returns.parquet": "39c46adac15f9b59b28d034949d173d09e6d9ac82442888e4034fe36c252488e"
+  },
+  "instruments": {
+    "target": "XLF",
+    "context": [
+      "SPY",
+      "TLT",
+      "SHY"
+    ],
+    "excluded": [
+      "BIL"
+    ]
+  },
+  "feature": "bond_relative_momentum_21 = log(TLT_t/TLT_t-21) - log(SHY_t/SHY_t-21)",
+  "target": "sqrt((252 / 21) * sum(min(r_{t+1:t+21}, 0)^2))",
+  "models": {
+    "A_XLF_SPY_context": [
+      "xlf_momentum_126",
+      "xlf_ewma_vol_annual",
+      "spy_momentum_21"
+    ],
+    "B_plus_bond_relative": [
+      "xlf_momentum_126",
+      "xlf_ewma_vol_annual",
+      "spy_momentum_21",
+      "bond_relative_momentum_21"
+    ]
+  },
+  "ridge_alpha_fixed": 1.0,
+  "evaluation": "expanding annual OOS 2018-2026; training rows require label_end_date <= previous calendar year end",
+  "uncertainty": {
+    "method": "circular block bootstrap of paired absolute-error differential",
+    "block_sessions": 21,
+    "replicates": 500,
+    "seed": 42,
+    "interval": "90%"
+  },
+  "runtime": {
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "numpy": "2.2.3",
+    "pandas": "2.3.1",
+    "platform": "Windows-10-10.0.19045-SP0"
+  },
+  "exploratory": true
+}

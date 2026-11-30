@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\avazq\OneDrive\Escritorio\cienciadatos\portafolio\quant-research-notes\Momentum_systematic_strategies\04_deep_momentum_networks\review\run_qr_dmn26.py", line 178, in main
+    assert all(panel_manifest["sha256"][name] == digest for name, digest in hashes.items())
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\avazq\OneDrive\Escritorio\cienciadatos\portafolio\quant-research-notes\Momentum_systematic_strategies\04_deep_momentum_networks\review\run_qr_dmn26.py", line 178, in <genexpr>
+    assert all(panel_manifest["sha256"][name] == digest for name, digest in hashes.items())
+               ~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'sha256'

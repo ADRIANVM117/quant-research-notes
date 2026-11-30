@@ -1,0 +1,11 @@
+check,result
+frozen panel SHA-256 matches both manifests,True
+BIL is excluded,True
+features known at decision close t,True
+downside label uses returns t+1 through t+21,True
+every training label completed by its annual cutoff,True
+both models use identical annual test dates,True
+normalization is fit on each training set only,True
+same fixed ridge penalty for models A and B,True
+OOS predictions unique by model and decision date,True
+all forecasts finite and non-negative,True

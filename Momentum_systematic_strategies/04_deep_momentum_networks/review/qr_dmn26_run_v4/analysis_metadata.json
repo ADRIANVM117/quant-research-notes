@@ -1,0 +1,45 @@
+{
+  "panel_hashes": {
+    "main_adjusted_close.parquet": "468a589340512c23aa311816848564f9e1b1ef4a23fca4f374224a0e6d986c9a",
+    "main_simple_returns.parquet": "a424c58e6d30943905e74b693bc4b7848924c74d21ca4eb2b17b3a3739827293",
+    "main_log_returns.parquet": "39c46adac15f9b59b28d034949d173d09e6d9ac82442888e4034fe36c252488e"
+  },
+  "freeze_manifest_dataset_version": "dmn_historical_2010_v1",
+  "assets": [
+    "XLE",
+    "XLF"
+  ],
+  "factors": {
+    "MKT": "SPY log return",
+    "SIZE": "IWM minus SPY log return",
+    "GV": "IWF minus IWD log return"
+  },
+  "rolling_ols": {
+    "window_sessions": 252,
+    "intercept": "included in systematic return",
+    "coefficients_available": "estimated through t-1; factors at t used only after close for attribution"
+  },
+  "momentum_window_sessions": 126,
+  "ewma_lambda": 0.94,
+  "risk_window_sessions": 21,
+  "targets": {
+    "H1": "sign(momentum_total_126 at t) * sum(log returns t+1 through t+21)",
+    "H2_risk": "annualised RMS of log returns t+1 through t+21",
+    "H2_loss": "max(-sum(log returns t+1 through t+21), 0)"
+  },
+  "models": {
+    "A": [
+      "momentum_total_126",
+      "updated_ewma_vol_annual"
+    ],
+    "B_H1": "A plus momentum_residual_126",
+    "B_H2": "A plus residual_rms_21"
+  },
+  "oos": "expanding annual forecasts 2013-2026; each training label must end no later than prior calendar year end",
+  "reconstruction_max_abs_error": 0.0,
+  "uncertainty": "fixed 21-session circular block bootstrap, 300 replicates, seed 42",
+  "runtime": {
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "numpy": "2.2.3"
+  }
+}

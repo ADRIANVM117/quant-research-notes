@@ -1,0 +1,8 @@
+check,result,detail
+three frozen policy families only,True,"TSMOM, Constant and chronological LSTM seeds 42/101/202"
+723 return intervals per policy path,True,same 2024-01-02 to 2026-11-17 window
+LSTM positions/costs equal Lab 13 chronological trajectories,True,max position diff=0.00e+00; max cost diff=3.39e-21
+panel hashes match freeze and panel manifests,True,three principal parquet matrices
+gross return equals exposure times XLF adjusted return,True,max absolute diff=9.99e-17
+0% carry reproduces original net P&L,True,max absolute diff=1.99e-16
+bridge returns retain inherited/effective source positions and zero fictitious turnover,True,cash accrues over their actual calendar interval

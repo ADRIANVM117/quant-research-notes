@@ -1,0 +1,12 @@
+check,result
+frozen main parquet hashes match manifests,True
+BIL excluded,True
+only XLE and XLF modelled,True
+252 prior sessions for OLS coefficients,True
+intercept included in systematic return,True
+systematic plus residual reconstructs total log return,True
+future labels begin t+1,True
+all training labels complete before annual cutoff,True
+OOS rows unique by asset hypothesis model date,True
+no nonfinite forecasts,True
+factor contemporaneous returns used only for attribution after close,True

@@ -1,0 +1,11 @@
+check,result
+frozen panel parquet hashes match manifests,True
+BIL excluded,True
+six equity training assets only,True
+checkpoint SHA-256 matches Lab 13 log,True
+checkpoint parameter hashes reproduce,True
+XLF stored positions reproduce within 1e-6,True
+training ends before 2024,True
+loss includes turnover cost at 5 bps,True
+no optimizer step or retraining performed,True
+bias perturbations fixed and symmetric,True

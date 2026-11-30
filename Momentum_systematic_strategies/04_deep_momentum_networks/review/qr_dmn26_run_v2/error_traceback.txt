@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "C:\Users\avazq\OneDrive\Escritorio\cienciadatos\portafolio\quant-research-notes\Momentum_systematic_strategies\04_deep_momentum_networks\review\run_qr_dmn26.py", line 179, in main
+    log_returns = pl.read_parquet(PANEL / "main_log_returns.parquet").to_pandas()
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\polars\dataframe\frame.py", line 2631, in to_pandas
+    return self._to_pandas_without_object_columns(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, use_pyarrow_extension_array=use_pyarrow_extension_array, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\polars\dataframe\frame.py", line 2682, in _to_pandas_without_object_columns
+    record_batches = df._df.to_pandas()
+ModuleNotFoundError: No module named 'pyarrow'
