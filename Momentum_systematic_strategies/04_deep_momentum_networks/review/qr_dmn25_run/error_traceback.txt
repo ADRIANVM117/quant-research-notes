@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\avazq\OneDrive\Escritorio\cienciadatos\portafolio\quant-research-notes\Momentum_systematic_strategies\04_deep_momentum_networks\review\run_qr_dmn25.py", line 82, in main
+    fig,axes=plt.subplots(1,2,figsize=(12,4),layout="constrained");plot=paired.sort_values("delta_mae_B_minus_A");axes[0].barh(plot.asset,plot.delta_mae_B_minus_A);axes[0].axvline(0,color="black");axes[0].set_title("B minus A: OOS MAE");axes[0].set_xlabel("annualised RMS volatility")
+             ^^^
+NameError: name 'plt' is not defined. Did you mean: 'pl'?

@@ -1,0 +1,11 @@
+check,result
+frozen panel hashes match,True
+BIL excluded,True
+ten approved assets,True
+prior/update surprise identity,True
+future RMS label begins t+1,True
+all training labels complete before annual cutoff,True
+OOS predictions unique,True
+training-only standardisation,True
+fixed 95th training surprise threshold,True
+no nonfinite forecasts,True
