@@ -1,0 +1,8 @@
+{
+  "state": "completed",
+  "timestamp_utc": "2026-11-29T19:44:23.069063+00:00",
+  "pid": 20428,
+  "exit_code": 0,
+  "elapsed_seconds": 465.952,
+  "executed_notebook": "Momentum_systematic_strategies\\04_deep_momentum_networks\\review\\qr_dmn15_v3_run\\08_history_diversity_factorial.executed.ipynb"
+}

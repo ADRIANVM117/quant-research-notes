@@ -1,0 +1,8 @@
+{
+  "state": "completed",
+  "timestamp_utc": "2026-11-30T00:40:42.705857+00:00",
+  "pid": 3180,
+  "exit_code": 0,
+  "elapsed_seconds": 40.74,
+  "executed_notebook": "Momentum_systematic_strategies\\04_deep_momentum_networks\\review\\qr_dmn19_run\\12_trend_direction_alignment.executed.ipynb"
+}

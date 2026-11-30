@@ -1,0 +1,9 @@
+check,result
+frozen hashes match,True
+XLF excluded from training calendar,True
+synthetic sequence tests,True
+723 returns per variant and seed,True
+three bridge sessions,True
+zero bridge turnover/costs,True
+recurrent gradients nonzero,True
+identical initialization per seed-cycle,True

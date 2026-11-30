@@ -1,0 +1,9 @@
+check,result
+frozen panel hashes,True
+BIL excluded,True
+27 source checkpoints,True
+6480 active decisions,True
+no duplicate active decision,True
+proposed residual bounded,True
+effective adjustment equals clip,True
+saved active positions reproduced within 2e-7,True

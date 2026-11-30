@@ -1,0 +1,8 @@
+{
+  "state": "completed",
+  "timestamp_utc": "2026-11-29T23:34:12.840899+00:00",
+  "pid": 18592,
+  "exit_code": 0,
+  "elapsed_seconds": 50.879,
+  "executed_notebook": "Momentum_systematic_strategies\\04_deep_momentum_networks\\review\\qr_dmn17_run\\10_path_dependence_diagnostics.executed.ipynb"
+}

@@ -1,0 +1,451 @@
+asset,period,outcome,feature,beta_standardized,observations
+GLD,2010–2017,aligned_forward_log_return_21,efficiency_21,0.07764885870103097,1887
+GLD,2010–2017,aligned_forward_log_return_21,efficiency_63,-0.15174946899714117,1887
+GLD,2010–2017,aligned_forward_log_return_21,sign_persistence_21,0.06450878635170357,1887
+GLD,2010–2017,aligned_forward_log_return_21,sign_persistence_63,-0.04116573376823771,1887
+GLD,2010–2017,aligned_forward_log_return_21,downside_variation_share_21,0.07088758575303863,1887
+GLD,2010–2017,future_whipsaw_21,efficiency_21,0.12869595364020503,1887
+GLD,2010–2017,future_whipsaw_21,efficiency_63,0.004749090699368344,1887
+GLD,2010–2017,future_whipsaw_21,sign_persistence_21,0.16796715996455944,1887
+GLD,2010–2017,future_whipsaw_21,sign_persistence_63,-0.026598043157631014,1887
+GLD,2010–2017,future_whipsaw_21,downside_variation_share_21,-0.1518405315089182,1887
+GLD,2010–2017,future_downside_variation_share_21,efficiency_21,-0.1245683853351202,1887
+GLD,2010–2017,future_downside_variation_share_21,efficiency_63,0.05328316043483143,1887
+GLD,2010–2017,future_downside_variation_share_21,sign_persistence_21,0.01541299571029306,1887
+GLD,2010–2017,future_downside_variation_share_21,sign_persistence_63,0.014264696998607796,1887
+GLD,2010–2017,future_downside_variation_share_21,downside_variation_share_21,-0.11923225585608278,1887
+GLD,2018–2023,aligned_forward_log_return_21,efficiency_21,0.09815041743172866,1509
+GLD,2018–2023,aligned_forward_log_return_21,efficiency_63,-0.0980598292736512,1509
+GLD,2018–2023,aligned_forward_log_return_21,sign_persistence_21,-0.10787161184476785,1509
+GLD,2018–2023,aligned_forward_log_return_21,sign_persistence_63,0.201094901226769,1509
+GLD,2018–2023,aligned_forward_log_return_21,downside_variation_share_21,0.09918786416670684,1509
+GLD,2018–2023,future_whipsaw_21,efficiency_21,-0.0020334883013189697,1509
+GLD,2018–2023,future_whipsaw_21,efficiency_63,0.22018085243269095,1509
+GLD,2018–2023,future_whipsaw_21,sign_persistence_21,-0.13456961922374822,1509
+GLD,2018–2023,future_whipsaw_21,sign_persistence_63,0.2437460415909422,1509
+GLD,2018–2023,future_whipsaw_21,downside_variation_share_21,0.11691362376180066,1509
+GLD,2018–2023,future_downside_variation_share_21,efficiency_21,0.001758415281543968,1509
+GLD,2018–2023,future_downside_variation_share_21,efficiency_63,0.08340450397748278,1509
+GLD,2018–2023,future_downside_variation_share_21,sign_persistence_21,0.10053141047051793,1509
+GLD,2018–2023,future_downside_variation_share_21,sign_persistence_63,-0.22034849348337313,1509
+GLD,2018–2023,future_downside_variation_share_21,downside_variation_share_21,0.06270050302345341,1509
+GLD,2024–2026 (exploratorio),aligned_forward_log_return_21,efficiency_21,0.32417777588172497,709
+GLD,2024–2026 (exploratorio),aligned_forward_log_return_21,efficiency_63,-0.3070030362767624,709
+GLD,2024–2026 (exploratorio),aligned_forward_log_return_21,sign_persistence_21,0.055065108909511024,709
+GLD,2024–2026 (exploratorio),aligned_forward_log_return_21,sign_persistence_63,-0.09464982062517638,709
+GLD,2024–2026 (exploratorio),aligned_forward_log_return_21,downside_variation_share_21,0.06816011973116218,709
+GLD,2024–2026 (exploratorio),future_whipsaw_21,efficiency_21,-0.21528167652122532,709
+GLD,2024–2026 (exploratorio),future_whipsaw_21,efficiency_63,-0.014137345039980424,709
+GLD,2024–2026 (exploratorio),future_whipsaw_21,sign_persistence_21,0.07393183234251413,709
+GLD,2024–2026 (exploratorio),future_whipsaw_21,sign_persistence_63,0.10675897049523136,709
+GLD,2024–2026 (exploratorio),future_whipsaw_21,downside_variation_share_21,-0.31805435018774586,709
+GLD,2024–2026 (exploratorio),future_downside_variation_share_21,efficiency_21,0.0943395319361357,709
+GLD,2024–2026 (exploratorio),future_downside_variation_share_21,efficiency_63,0.16787256535346634,709
+GLD,2024–2026 (exploratorio),future_downside_variation_share_21,sign_persistence_21,-0.19481415109153769,709
+GLD,2024–2026 (exploratorio),future_downside_variation_share_21,sign_persistence_63,0.1948728265920738,709
+GLD,2024–2026 (exploratorio),future_downside_variation_share_21,downside_variation_share_21,0.061833403286399094,709
+IWD,2010–2017,aligned_forward_log_return_21,efficiency_21,0.07949672918005231,1887
+IWD,2010–2017,aligned_forward_log_return_21,efficiency_63,-0.04823394976076814,1887
+IWD,2010–2017,aligned_forward_log_return_21,sign_persistence_21,-0.08938143872321534,1887
+IWD,2010–2017,aligned_forward_log_return_21,sign_persistence_63,-0.00024189264410909295,1887
+IWD,2010–2017,aligned_forward_log_return_21,downside_variation_share_21,0.11292590070019473,1887
+IWD,2010–2017,future_whipsaw_21,efficiency_21,-0.007465209930887118,1887
+IWD,2010–2017,future_whipsaw_21,efficiency_63,0.03432128839484315,1887
+IWD,2010–2017,future_whipsaw_21,sign_persistence_21,-0.0606401237710838,1887
+IWD,2010–2017,future_whipsaw_21,sign_persistence_63,0.014745133551221267,1887
+IWD,2010–2017,future_whipsaw_21,downside_variation_share_21,-0.14420306123441112,1887
+IWD,2010–2017,future_downside_variation_share_21,efficiency_21,-0.021907859506202318,1887
+IWD,2010–2017,future_downside_variation_share_21,efficiency_63,0.01821309299599222,1887
+IWD,2010–2017,future_downside_variation_share_21,sign_persistence_21,-0.11477930894857322,1887
+IWD,2010–2017,future_downside_variation_share_21,sign_persistence_63,0.09000713940377829,1887
+IWD,2010–2017,future_downside_variation_share_21,downside_variation_share_21,-0.06505046463482858,1887
+IWD,2018–2023,aligned_forward_log_return_21,efficiency_21,0.046483867523119116,1509
+IWD,2018–2023,aligned_forward_log_return_21,efficiency_63,-0.18902247860503896,1509
+IWD,2018–2023,aligned_forward_log_return_21,sign_persistence_21,0.011218128027328318,1509
+IWD,2018–2023,aligned_forward_log_return_21,sign_persistence_63,-0.12370348299922698,1509
+IWD,2018–2023,aligned_forward_log_return_21,downside_variation_share_21,-0.03293119967822881,1509
+IWD,2018–2023,future_whipsaw_21,efficiency_21,-0.20025332379672295,1509
+IWD,2018–2023,future_whipsaw_21,efficiency_63,0.04186765786446539,1509
+IWD,2018–2023,future_whipsaw_21,sign_persistence_21,0.10075417120631046,1509
+IWD,2018–2023,future_whipsaw_21,sign_persistence_63,0.05930586180343844,1509
+IWD,2018–2023,future_whipsaw_21,downside_variation_share_21,-0.15414795660042233,1509
+IWD,2018–2023,future_downside_variation_share_21,efficiency_21,0.044789515344758765,1509
+IWD,2018–2023,future_downside_variation_share_21,efficiency_63,0.013319794777789957,1509
+IWD,2018–2023,future_downside_variation_share_21,sign_persistence_21,-0.059281874147194845,1509
+IWD,2018–2023,future_downside_variation_share_21,sign_persistence_63,0.048320361843172316,1509
+IWD,2018–2023,future_downside_variation_share_21,downside_variation_share_21,-0.04239729306834183,1509
+IWD,2024–2026 (exploratorio),aligned_forward_log_return_21,efficiency_21,-0.08371474835293743,709
+IWD,2024–2026 (exploratorio),aligned_forward_log_return_21,efficiency_63,-0.07154961638074109,709
+IWD,2024–2026 (exploratorio),aligned_forward_log_return_21,sign_persistence_21,0.3285135719321439,709
+IWD,2024–2026 (exploratorio),aligned_forward_log_return_21,sign_persistence_63,-0.06975739983594477,709
+IWD,2024–2026 (exploratorio),aligned_forward_log_return_21,downside_variation_share_21,0.1266883355527944,709
+IWD,2024–2026 (exploratorio),future_whipsaw_21,efficiency_21,0.10292174629611847,709
+IWD,2024–2026 (exploratorio),future_whipsaw_21,efficiency_63,-0.22223508086021393,709
+IWD,2024–2026 (exploratorio),future_whipsaw_21,sign_persistence_21,-0.005971160969528246,709
+IWD,2024–2026 (exploratorio),future_whipsaw_21,sign_persistence_63,0.14318161730053403,709
+IWD,2024–2026 (exploratorio),future_whipsaw_21,downside_variation_share_21,-0.0718550542550275,709
+IWD,2024–2026 (exploratorio),future_downside_variation_share_21,efficiency_21,0.08970784864767602,709
+IWD,2024–2026 (exploratorio),future_downside_variation_share_21,efficiency_63,0.035685150317048414,709
+IWD,2024–2026 (exploratorio),future_downside_variation_share_21,sign_persistence_21,-0.2527493021084289,709
+IWD,2024–2026 (exploratorio),future_downside_variation_share_21,sign_persistence_63,0.10606902878786544,709
+IWD,2024–2026 (exploratorio),future_downside_variation_share_21,downside_variation_share_21,-0.18291876581266794,709
+IWF,2010–2017,aligned_forward_log_return_21,efficiency_21,0.0526403965271595,1887
+IWF,2010–2017,aligned_forward_log_return_21,efficiency_63,-0.030091480481921236,1887
+IWF,2010–2017,aligned_forward_log_return_21,sign_persistence_21,-0.04891845974740217,1887
+IWF,2010–2017,aligned_forward_log_return_21,sign_persistence_63,-0.015968907327093017,1887
+IWF,2010–2017,aligned_forward_log_return_21,downside_variation_share_21,0.14664703788475725,1887
+IWF,2010–2017,future_whipsaw_21,efficiency_21,0.136152637331509,1887
+IWF,2010–2017,future_whipsaw_21,efficiency_63,0.1059593822441693,1887
+IWF,2010–2017,future_whipsaw_21,sign_persistence_21,0.20809622647673476,1887
+IWF,2010–2017,future_whipsaw_21,sign_persistence_63,-0.16768405341397533,1887
+IWF,2010–2017,future_whipsaw_21,downside_variation_share_21,-0.0017626638326950494,1887
+IWF,2010–2017,future_downside_variation_share_21,efficiency_21,0.007496430459733645,1887
+IWF,2010–2017,future_downside_variation_share_21,efficiency_63,-0.06774281111949884,1887
+IWF,2010–2017,future_downside_variation_share_21,sign_persistence_21,0.07248058414780194,1887
+IWF,2010–2017,future_downside_variation_share_21,sign_persistence_63,0.022018126574291773,1887
+IWF,2010–2017,future_downside_variation_share_21,downside_variation_share_21,-0.028855248108208123,1887
+IWF,2018–2023,aligned_forward_log_return_21,efficiency_21,0.026098610628167415,1509
+IWF,2018–2023,aligned_forward_log_return_21,efficiency_63,-0.30775130489366254,1509
+IWF,2018–2023,aligned_forward_log_return_21,sign_persistence_21,0.056450020621279504,1509
+IWF,2018–2023,aligned_forward_log_return_21,sign_persistence_63,-0.17575482314959745,1509
+IWF,2018–2023,aligned_forward_log_return_21,downside_variation_share_21,-0.002753933641891252,1509
+IWF,2018–2023,future_whipsaw_21,efficiency_21,-0.06928613815434345,1509
+IWF,2018–2023,future_whipsaw_21,efficiency_63,0.030690344497594765,1509
+IWF,2018–2023,future_whipsaw_21,sign_persistence_21,0.11533539554076713,1509
+IWF,2018–2023,future_whipsaw_21,sign_persistence_63,0.1483652556127306,1509
+IWF,2018–2023,future_whipsaw_21,downside_variation_share_21,-0.02761147993664806,1509
+IWF,2018–2023,future_downside_variation_share_21,efficiency_21,0.07244121817253894,1509
+IWF,2018–2023,future_downside_variation_share_21,efficiency_63,0.14510042651489408,1509
+IWF,2018–2023,future_downside_variation_share_21,sign_persistence_21,-0.052712494435322006,1509
+IWF,2018–2023,future_downside_variation_share_21,sign_persistence_63,0.04213670930236675,1509
+IWF,2018–2023,future_downside_variation_share_21,downside_variation_share_21,-0.030662722611374347,1509
+IWF,2024–2026 (exploratorio),aligned_forward_log_return_21,efficiency_21,-0.0339486049630728,709
+IWF,2024–2026 (exploratorio),aligned_forward_log_return_21,efficiency_63,-0.04555220371340681,709
+IWF,2024–2026 (exploratorio),aligned_forward_log_return_21,sign_persistence_21,0.03437248074296592,709
+IWF,2024–2026 (exploratorio),aligned_forward_log_return_21,sign_persistence_63,-0.04717351046605941,709
+IWF,2024–2026 (exploratorio),aligned_forward_log_return_21,downside_variation_share_21,-0.14523677991944955,709
+IWF,2024–2026 (exploratorio),future_whipsaw_21,efficiency_21,0.06396048052300979,709
+IWF,2024–2026 (exploratorio),future_whipsaw_21,efficiency_63,0.22307754763677026,709
+IWF,2024–2026 (exploratorio),future_whipsaw_21,sign_persistence_21,-0.07600867943566117,709
+IWF,2024–2026 (exploratorio),future_whipsaw_21,sign_persistence_63,0.1076283292732818,709
+IWF,2024–2026 (exploratorio),future_whipsaw_21,downside_variation_share_21,0.12715227905181986,709
+IWF,2024–2026 (exploratorio),future_downside_variation_share_21,efficiency_21,0.11185754981315166,709
+IWF,2024–2026 (exploratorio),future_downside_variation_share_21,efficiency_63,-0.15783675645622106,709
+IWF,2024–2026 (exploratorio),future_downside_variation_share_21,sign_persistence_21,-0.06377450530610498,709
+IWF,2024–2026 (exploratorio),future_downside_variation_share_21,sign_persistence_63,0.16437622589202577,709
+IWF,2024–2026 (exploratorio),future_downside_variation_share_21,downside_variation_share_21,0.17475779040425593,709
+IWM,2010–2017,aligned_forward_log_return_21,efficiency_21,0.03439544828258235,1887
+IWM,2010–2017,aligned_forward_log_return_21,efficiency_63,-0.051950918852470086,1887
+IWM,2010–2017,aligned_forward_log_return_21,sign_persistence_21,-0.04298992803392496,1887
+IWM,2010–2017,aligned_forward_log_return_21,sign_persistence_63,-0.05081022868971284,1887
+IWM,2010–2017,aligned_forward_log_return_21,downside_variation_share_21,0.15062348743175202,1887
+IWM,2010–2017,future_whipsaw_21,efficiency_21,0.11190227623847043,1887
+IWM,2010–2017,future_whipsaw_21,efficiency_63,0.1570434226922839,1887
+IWM,2010–2017,future_whipsaw_21,sign_persistence_21,-0.10280460134849957,1887
+IWM,2010–2017,future_whipsaw_21,sign_persistence_63,0.10007601748965983,1887
+IWM,2010–2017,future_whipsaw_21,downside_variation_share_21,-0.144231752854201,1887
+IWM,2010–2017,future_downside_variation_share_21,efficiency_21,-0.03566551552863028,1887
+IWM,2010–2017,future_downside_variation_share_21,efficiency_63,0.03640546771379334,1887
+IWM,2010–2017,future_downside_variation_share_21,sign_persistence_21,0.056393102020077475,1887
+IWM,2010–2017,future_downside_variation_share_21,sign_persistence_63,0.04962122948830995,1887
+IWM,2010–2017,future_downside_variation_share_21,downside_variation_share_21,-0.06636128192922106,1887
+IWM,2018–2023,aligned_forward_log_return_21,efficiency_21,0.035904812922188625,1509
+IWM,2018–2023,aligned_forward_log_return_21,efficiency_63,-0.11841299095286564,1509
+IWM,2018–2023,aligned_forward_log_return_21,sign_persistence_21,-0.06384589931711304,1509
+IWM,2018–2023,aligned_forward_log_return_21,sign_persistence_63,0.009506105099217895,1509
+IWM,2018–2023,aligned_forward_log_return_21,downside_variation_share_21,-0.09266251040026727,1509
+IWM,2018–2023,future_whipsaw_21,efficiency_21,-0.0434761966822715,1509
+IWM,2018–2023,future_whipsaw_21,efficiency_63,-0.04337069056529213,1509
+IWM,2018–2023,future_whipsaw_21,sign_persistence_21,-0.12797580487369387,1509
+IWM,2018–2023,future_whipsaw_21,sign_persistence_63,0.10810594240311937,1509
+IWM,2018–2023,future_whipsaw_21,downside_variation_share_21,0.047508233367316965,1509
+IWM,2018–2023,future_downside_variation_share_21,efficiency_21,0.02431741108231064,1509
+IWM,2018–2023,future_downside_variation_share_21,efficiency_63,-0.06543749382231985,1509
+IWM,2018–2023,future_downside_variation_share_21,sign_persistence_21,-0.004725194385658944,1509
+IWM,2018–2023,future_downside_variation_share_21,sign_persistence_63,0.014262666064428744,1509
+IWM,2018–2023,future_downside_variation_share_21,downside_variation_share_21,0.005552124718492951,1509
+IWM,2024–2026 (exploratorio),aligned_forward_log_return_21,efficiency_21,0.1325157417410348,709
+IWM,2024–2026 (exploratorio),aligned_forward_log_return_21,efficiency_63,-0.13062028306360213,709
+IWM,2024–2026 (exploratorio),aligned_forward_log_return_21,sign_persistence_21,-0.013215207603156504,709
+IWM,2024–2026 (exploratorio),aligned_forward_log_return_21,sign_persistence_63,0.023555389081571926,709
+IWM,2024–2026 (exploratorio),aligned_forward_log_return_21,downside_variation_share_21,0.18606404370806828,709
+IWM,2024–2026 (exploratorio),future_whipsaw_21,efficiency_21,-0.026941154287802055,709
+IWM,2024–2026 (exploratorio),future_whipsaw_21,efficiency_63,0.11215423528465841,709
+IWM,2024–2026 (exploratorio),future_whipsaw_21,sign_persistence_21,0.12752682532017767,709
+IWM,2024–2026 (exploratorio),future_whipsaw_21,sign_persistence_63,-0.014181413778377358,709
+IWM,2024–2026 (exploratorio),future_whipsaw_21,downside_variation_share_21,-0.2078827240582908,709
+IWM,2024–2026 (exploratorio),future_downside_variation_share_21,efficiency_21,0.055030039307825185,709
+IWM,2024–2026 (exploratorio),future_downside_variation_share_21,efficiency_63,0.15709839757473984,709
+IWM,2024–2026 (exploratorio),future_downside_variation_share_21,sign_persistence_21,-0.12835868914525372,709
+IWM,2024–2026 (exploratorio),future_downside_variation_share_21,sign_persistence_63,0.13441112935437982,709
+IWM,2024–2026 (exploratorio),future_downside_variation_share_21,downside_variation_share_21,0.01927017966796532,709
+QQQ,2010–2017,aligned_forward_log_return_21,efficiency_21,-0.0016363474705161016,1887
+QQQ,2010–2017,aligned_forward_log_return_21,efficiency_63,-0.13570319352370327,1887
+QQQ,2010–2017,aligned_forward_log_return_21,sign_persistence_21,-0.011463389435653613,1887
+QQQ,2010–2017,aligned_forward_log_return_21,sign_persistence_63,-0.07095218539725003,1887
+QQQ,2010–2017,aligned_forward_log_return_21,downside_variation_share_21,0.008107743738154835,1887
+QQQ,2010–2017,future_whipsaw_21,efficiency_21,0.06744697684788342,1887
+QQQ,2010–2017,future_whipsaw_21,efficiency_63,0.1099116131995085,1887
+QQQ,2010–2017,future_whipsaw_21,sign_persistence_21,0.08509447332819584,1887
+QQQ,2010–2017,future_whipsaw_21,sign_persistence_63,-0.01458203356211478,1887
+QQQ,2010–2017,future_whipsaw_21,downside_variation_share_21,0.01703322124631028,1887
+QQQ,2010–2017,future_downside_variation_share_21,efficiency_21,0.004626598220411827,1887
+QQQ,2010–2017,future_downside_variation_share_21,efficiency_63,0.02590766080015822,1887
+QQQ,2010–2017,future_downside_variation_share_21,sign_persistence_21,0.11987617563242989,1887
+QQQ,2010–2017,future_downside_variation_share_21,sign_persistence_63,0.01944153407863181,1887
+QQQ,2010–2017,future_downside_variation_share_21,downside_variation_share_21,-0.10334037916269165,1887
+QQQ,2018–2023,aligned_forward_log_return_21,efficiency_21,0.03832253653713072,1509
+QQQ,2018–2023,aligned_forward_log_return_21,efficiency_63,-0.28119636398392817,1509
+QQQ,2018–2023,aligned_forward_log_return_21,sign_persistence_21,0.16314948646991567,1509
+QQQ,2018–2023,aligned_forward_log_return_21,sign_persistence_63,-0.28940823792817566,1509
+QQQ,2018–2023,aligned_forward_log_return_21,downside_variation_share_21,0.0014484526711994322,1509
+QQQ,2018–2023,future_whipsaw_21,efficiency_21,-0.08376138398606295,1509
+QQQ,2018–2023,future_whipsaw_21,efficiency_63,-0.06052289729799547,1509
+QQQ,2018–2023,future_whipsaw_21,sign_persistence_21,-0.04584960472833076,1509
+QQQ,2018–2023,future_whipsaw_21,sign_persistence_63,0.18846374647964328,1509
+QQQ,2018–2023,future_whipsaw_21,downside_variation_share_21,-0.017794953822455765,1509
+QQQ,2018–2023,future_downside_variation_share_21,efficiency_21,0.0700475190672463,1509
+QQQ,2018–2023,future_downside_variation_share_21,efficiency_63,0.1272972078678214,1509
+QQQ,2018–2023,future_downside_variation_share_21,sign_persistence_21,-0.2741563277945927,1509
+QQQ,2018–2023,future_downside_variation_share_21,sign_persistence_63,0.27362615232712895,1509
+QQQ,2018–2023,future_downside_variation_share_21,downside_variation_share_21,-0.030245824356063364,1509
+QQQ,2024–2026 (exploratorio),aligned_forward_log_return_21,efficiency_21,-0.05317541459828637,709
+QQQ,2024–2026 (exploratorio),aligned_forward_log_return_21,efficiency_63,-0.14866829667478884,709
+QQQ,2024–2026 (exploratorio),aligned_forward_log_return_21,sign_persistence_21,0.06641032747800807,709
+QQQ,2024–2026 (exploratorio),aligned_forward_log_return_21,sign_persistence_63,-0.06661976920013332,709
+QQQ,2024–2026 (exploratorio),aligned_forward_log_return_21,downside_variation_share_21,-0.2332763662848143,709
+QQQ,2024–2026 (exploratorio),future_whipsaw_21,efficiency_21,0.09184721686150901,709
+QQQ,2024–2026 (exploratorio),future_whipsaw_21,efficiency_63,-0.1356252291154049,709
+QQQ,2024–2026 (exploratorio),future_whipsaw_21,sign_persistence_21,-0.04109390862264806,709
+QQQ,2024–2026 (exploratorio),future_whipsaw_21,sign_persistence_63,0.44686202685501164,709
+QQQ,2024–2026 (exploratorio),future_whipsaw_21,downside_variation_share_21,0.08623462238021248,709
+QQQ,2024–2026 (exploratorio),future_downside_variation_share_21,efficiency_21,0.07004300065690572,709
+QQQ,2024–2026 (exploratorio),future_downside_variation_share_21,efficiency_63,-0.02852768026910353,709
+QQQ,2024–2026 (exploratorio),future_downside_variation_share_21,sign_persistence_21,-0.1494132712260403,709
+QQQ,2024–2026 (exploratorio),future_downside_variation_share_21,sign_persistence_63,0.23655095428154418,709
+QQQ,2024–2026 (exploratorio),future_downside_variation_share_21,downside_variation_share_21,0.12557518053102035,709
+SHY,2010–2017,aligned_forward_log_return_21,efficiency_21,-0.07047479762840404,1887
+SHY,2010–2017,aligned_forward_log_return_21,efficiency_63,-0.013380312680112364,1887
+SHY,2010–2017,aligned_forward_log_return_21,sign_persistence_21,0.010353436571605418,1887
+SHY,2010–2017,aligned_forward_log_return_21,sign_persistence_63,0.07272379983121144,1887
+SHY,2010–2017,aligned_forward_log_return_21,downside_variation_share_21,0.12297419321154877,1887
+SHY,2010–2017,future_whipsaw_21,efficiency_21,-0.02706136440859491,1887
+SHY,2010–2017,future_whipsaw_21,efficiency_63,-0.0021889693550128262,1887
+SHY,2010–2017,future_whipsaw_21,sign_persistence_21,-0.030245478907549916,1887
+SHY,2010–2017,future_whipsaw_21,sign_persistence_63,0.014680331808812895,1887
+SHY,2010–2017,future_whipsaw_21,downside_variation_share_21,-0.09358463559944494,1887
+SHY,2010–2017,future_downside_variation_share_21,efficiency_21,0.18755087330199333,1887
+SHY,2010–2017,future_downside_variation_share_21,efficiency_63,-0.08097866488145919,1887
+SHY,2010–2017,future_downside_variation_share_21,sign_persistence_21,-0.0724545508487615,1887
+SHY,2010–2017,future_downside_variation_share_21,sign_persistence_63,-0.09567419636330121,1887
+SHY,2010–2017,future_downside_variation_share_21,downside_variation_share_21,-0.14361854947312377,1887
+SHY,2018–2023,aligned_forward_log_return_21,efficiency_21,-0.01591793029402003,1509
+SHY,2018–2023,aligned_forward_log_return_21,efficiency_63,0.3477946138020315,1509
+SHY,2018–2023,aligned_forward_log_return_21,sign_persistence_21,0.07864951718104143,1509
+SHY,2018–2023,aligned_forward_log_return_21,sign_persistence_63,-0.17951056492474388,1509
+SHY,2018–2023,aligned_forward_log_return_21,downside_variation_share_21,-0.09882918164772592,1509
+SHY,2018–2023,future_whipsaw_21,efficiency_21,-0.17449392420706705,1509
+SHY,2018–2023,future_whipsaw_21,efficiency_63,0.09582612507790414,1509
+SHY,2018–2023,future_whipsaw_21,sign_persistence_21,-0.16240590332816027,1509
+SHY,2018–2023,future_whipsaw_21,sign_persistence_63,0.19990854974915004,1509
+SHY,2018–2023,future_whipsaw_21,downside_variation_share_21,0.15012295215173024,1509
+SHY,2018–2023,future_downside_variation_share_21,efficiency_21,0.024260326349713205,1509
+SHY,2018–2023,future_downside_variation_share_21,efficiency_63,-0.0021357351355858313,1509
+SHY,2018–2023,future_downside_variation_share_21,sign_persistence_21,-0.12185567172328236,1509
+SHY,2018–2023,future_downside_variation_share_21,sign_persistence_63,-0.0450232581031447,1509
+SHY,2018–2023,future_downside_variation_share_21,downside_variation_share_21,0.07666105688013904,1509
+SHY,2024–2026 (exploratorio),aligned_forward_log_return_21,efficiency_21,0.22482042050696271,709
+SHY,2024–2026 (exploratorio),aligned_forward_log_return_21,efficiency_63,-0.06751852620081979,709
+SHY,2024–2026 (exploratorio),aligned_forward_log_return_21,sign_persistence_21,0.11429915377143615,709
+SHY,2024–2026 (exploratorio),aligned_forward_log_return_21,sign_persistence_63,-0.17317047233080907,709
+SHY,2024–2026 (exploratorio),aligned_forward_log_return_21,downside_variation_share_21,0.05064848727251197,709
+SHY,2024–2026 (exploratorio),future_whipsaw_21,efficiency_21,-0.10759995094572024,709
+SHY,2024–2026 (exploratorio),future_whipsaw_21,efficiency_63,-0.13713137213594673,709
+SHY,2024–2026 (exploratorio),future_whipsaw_21,sign_persistence_21,-0.030514651257628773,709
+SHY,2024–2026 (exploratorio),future_whipsaw_21,sign_persistence_63,0.20025232993192066,709
+SHY,2024–2026 (exploratorio),future_whipsaw_21,downside_variation_share_21,-0.004909696454379886,709
+SHY,2024–2026 (exploratorio),future_downside_variation_share_21,efficiency_21,-0.2730875339944776,709
+SHY,2024–2026 (exploratorio),future_downside_variation_share_21,efficiency_63,-0.008617038726138733,709
+SHY,2024–2026 (exploratorio),future_downside_variation_share_21,sign_persistence_21,-0.039471372307838634,709
+SHY,2024–2026 (exploratorio),future_downside_variation_share_21,sign_persistence_63,0.1855283563296689,709
+SHY,2024–2026 (exploratorio),future_downside_variation_share_21,downside_variation_share_21,-0.20018291652288084,709
+SPY,2010–2017,aligned_forward_log_return_21,efficiency_21,0.09385108610298952,1887
+SPY,2010–2017,aligned_forward_log_return_21,efficiency_63,-0.03607620727997373,1887
+SPY,2010–2017,aligned_forward_log_return_21,sign_persistence_21,-0.1378178305091619,1887
+SPY,2010–2017,aligned_forward_log_return_21,sign_persistence_63,0.06572834434583973,1887
+SPY,2010–2017,aligned_forward_log_return_21,downside_variation_share_21,0.1638135410399266,1887
+SPY,2010–2017,future_whipsaw_21,efficiency_21,0.015825249224618088,1887
+SPY,2010–2017,future_whipsaw_21,efficiency_63,0.07008309420509587,1887
+SPY,2010–2017,future_whipsaw_21,sign_persistence_21,0.16720802794998169,1887
+SPY,2010–2017,future_whipsaw_21,sign_persistence_63,-0.1637754730416159,1887
+SPY,2010–2017,future_whipsaw_21,downside_variation_share_21,-0.02848049818952644,1887
+SPY,2010–2017,future_downside_variation_share_21,efficiency_21,-0.024839586332841,1887
+SPY,2010–2017,future_downside_variation_share_21,efficiency_63,-0.009704014798049535,1887
+SPY,2010–2017,future_downside_variation_share_21,sign_persistence_21,0.015571926620306067,1887
+SPY,2010–2017,future_downside_variation_share_21,sign_persistence_63,-0.04104871575008008,1887
+SPY,2010–2017,future_downside_variation_share_21,downside_variation_share_21,-0.049275925571427334,1887
+SPY,2018–2023,aligned_forward_log_return_21,efficiency_21,0.027026455105868347,1509
+SPY,2018–2023,aligned_forward_log_return_21,efficiency_63,-0.3245924620097235,1509
+SPY,2018–2023,aligned_forward_log_return_21,sign_persistence_21,0.06913212776184052,1509
+SPY,2018–2023,aligned_forward_log_return_21,sign_persistence_63,-0.2677060010964708,1509
+SPY,2018–2023,aligned_forward_log_return_21,downside_variation_share_21,0.05212920491241767,1509
+SPY,2018–2023,future_whipsaw_21,efficiency_21,-0.12962490266943455,1509
+SPY,2018–2023,future_whipsaw_21,efficiency_63,0.002469659326211371,1509
+SPY,2018–2023,future_whipsaw_21,sign_persistence_21,0.021208889132693462,1509
+SPY,2018–2023,future_whipsaw_21,sign_persistence_63,0.09919924939590732,1509
+SPY,2018–2023,future_whipsaw_21,downside_variation_share_21,-0.07574075788075384,1509
+SPY,2018–2023,future_downside_variation_share_21,efficiency_21,0.12127719987234753,1509
+SPY,2018–2023,future_downside_variation_share_21,efficiency_63,0.1282625217381238,1509
+SPY,2018–2023,future_downside_variation_share_21,sign_persistence_21,-0.14406574524558924,1509
+SPY,2018–2023,future_downside_variation_share_21,sign_persistence_63,0.2855866089168392,1509
+SPY,2018–2023,future_downside_variation_share_21,downside_variation_share_21,-0.046288197619101634,1509
+SPY,2024–2026 (exploratorio),aligned_forward_log_return_21,efficiency_21,-0.06247009738831544,709
+SPY,2024–2026 (exploratorio),aligned_forward_log_return_21,efficiency_63,0.05028256055426377,709
+SPY,2024–2026 (exploratorio),aligned_forward_log_return_21,sign_persistence_21,0.05214852568911597,709
+SPY,2024–2026 (exploratorio),aligned_forward_log_return_21,sign_persistence_63,0.03298285969279846,709
+SPY,2024–2026 (exploratorio),aligned_forward_log_return_21,downside_variation_share_21,-0.08299487163825679,709
+SPY,2024–2026 (exploratorio),future_whipsaw_21,efficiency_21,-0.04663826937413673,709
+SPY,2024–2026 (exploratorio),future_whipsaw_21,efficiency_63,-0.03843107704479856,709
+SPY,2024–2026 (exploratorio),future_whipsaw_21,sign_persistence_21,-0.2653453027712271,709
+SPY,2024–2026 (exploratorio),future_whipsaw_21,sign_persistence_63,0.23106116158778578,709
+SPY,2024–2026 (exploratorio),future_whipsaw_21,downside_variation_share_21,-0.18242556559869635,709
+SPY,2024–2026 (exploratorio),future_downside_variation_share_21,efficiency_21,-0.03546094871481928,709
+SPY,2024–2026 (exploratorio),future_downside_variation_share_21,efficiency_63,-0.08114446830634611,709
+SPY,2024–2026 (exploratorio),future_downside_variation_share_21,sign_persistence_21,-0.04805091954090241,709
+SPY,2024–2026 (exploratorio),future_downside_variation_share_21,sign_persistence_63,0.027303499936094447,709
+SPY,2024–2026 (exploratorio),future_downside_variation_share_21,downside_variation_share_21,-0.014238982923183915,709
+TLT,2010–2017,aligned_forward_log_return_21,efficiency_21,0.0021615883708512446,1887
+TLT,2010–2017,aligned_forward_log_return_21,efficiency_63,-0.020791112438334224,1887
+TLT,2010–2017,aligned_forward_log_return_21,sign_persistence_21,0.0016744742630684095,1887
+TLT,2010–2017,aligned_forward_log_return_21,sign_persistence_63,0.07386753841325908,1887
+TLT,2010–2017,aligned_forward_log_return_21,downside_variation_share_21,0.0283035345265059,1887
+TLT,2010–2017,future_whipsaw_21,efficiency_21,0.08646043223951343,1887
+TLT,2010–2017,future_whipsaw_21,efficiency_63,0.0317581022054959,1887
+TLT,2010–2017,future_whipsaw_21,sign_persistence_21,-0.031175874165918924,1887
+TLT,2010–2017,future_whipsaw_21,sign_persistence_63,0.18405352213511478,1887
+TLT,2010–2017,future_whipsaw_21,downside_variation_share_21,-0.005914498488379775,1887
+TLT,2010–2017,future_downside_variation_share_21,efficiency_21,0.1835247978907426,1887
+TLT,2010–2017,future_downside_variation_share_21,efficiency_63,-0.04882932501759135,1887
+TLT,2010–2017,future_downside_variation_share_21,sign_persistence_21,-0.10655734650609756,1887
+TLT,2010–2017,future_downside_variation_share_21,sign_persistence_63,-0.15525150348779437,1887
+TLT,2010–2017,future_downside_variation_share_21,downside_variation_share_21,0.053527277053922774,1887
+TLT,2018–2023,aligned_forward_log_return_21,efficiency_21,0.07427660637568512,1509
+TLT,2018–2023,aligned_forward_log_return_21,efficiency_63,-0.027221436013962423,1509
+TLT,2018–2023,aligned_forward_log_return_21,sign_persistence_21,-0.16315263343590897,1509
+TLT,2018–2023,aligned_forward_log_return_21,sign_persistence_63,0.12845345616078452,1509
+TLT,2018–2023,aligned_forward_log_return_21,downside_variation_share_21,0.1473713725898295,1509
+TLT,2018–2023,future_whipsaw_21,efficiency_21,-0.001846113521196957,1509
+TLT,2018–2023,future_whipsaw_21,efficiency_63,-0.1411276346555029,1509
+TLT,2018–2023,future_whipsaw_21,sign_persistence_21,0.19624623132828167,1509
+TLT,2018–2023,future_whipsaw_21,sign_persistence_63,-0.027423886884630874,1509
+TLT,2018–2023,future_whipsaw_21,downside_variation_share_21,0.06928310740966227,1509
+TLT,2018–2023,future_downside_variation_share_21,efficiency_21,0.06058798907605749,1509
+TLT,2018–2023,future_downside_variation_share_21,efficiency_63,-0.13290378994177324,1509
+TLT,2018–2023,future_downside_variation_share_21,sign_persistence_21,0.039731243936019525,1509
+TLT,2018–2023,future_downside_variation_share_21,sign_persistence_63,-0.06705637121026131,1509
+TLT,2018–2023,future_downside_variation_share_21,downside_variation_share_21,0.03209712944769107,1509
+TLT,2024–2026 (exploratorio),aligned_forward_log_return_21,efficiency_21,-0.13053116626325587,709
+TLT,2024–2026 (exploratorio),aligned_forward_log_return_21,efficiency_63,-0.12794036793923663,709
+TLT,2024–2026 (exploratorio),aligned_forward_log_return_21,sign_persistence_21,-0.024717405838677077,709
+TLT,2024–2026 (exploratorio),aligned_forward_log_return_21,sign_persistence_63,-0.010686019925110583,709
+TLT,2024–2026 (exploratorio),aligned_forward_log_return_21,downside_variation_share_21,0.03670457956049189,709
+TLT,2024–2026 (exploratorio),future_whipsaw_21,efficiency_21,0.03088331767508555,709
+TLT,2024–2026 (exploratorio),future_whipsaw_21,efficiency_63,-0.059581297061462854,709
+TLT,2024–2026 (exploratorio),future_whipsaw_21,sign_persistence_21,0.14293966687329773,709
+TLT,2024–2026 (exploratorio),future_whipsaw_21,sign_persistence_63,-0.1388632314181658,709
+TLT,2024–2026 (exploratorio),future_whipsaw_21,downside_variation_share_21,0.1602572479483185,709
+TLT,2024–2026 (exploratorio),future_downside_variation_share_21,efficiency_21,-0.08115396011592377,709
+TLT,2024–2026 (exploratorio),future_downside_variation_share_21,efficiency_63,-0.09764460625633954,709
+TLT,2024–2026 (exploratorio),future_downside_variation_share_21,sign_persistence_21,0.06847140836357514,709
+TLT,2024–2026 (exploratorio),future_downside_variation_share_21,sign_persistence_63,-0.02993908044735904,709
+TLT,2024–2026 (exploratorio),future_downside_variation_share_21,downside_variation_share_21,-0.15608823285248,709
+XLE,2010–2017,aligned_forward_log_return_21,efficiency_21,-0.016687753134573616,1887
+XLE,2010–2017,aligned_forward_log_return_21,efficiency_63,0.022156528479263488,1887
+XLE,2010–2017,aligned_forward_log_return_21,sign_persistence_21,0.06688229016949984,1887
+XLE,2010–2017,aligned_forward_log_return_21,sign_persistence_63,-0.1163393333876798,1887
+XLE,2010–2017,aligned_forward_log_return_21,downside_variation_share_21,-0.024547640965843692,1887
+XLE,2010–2017,future_whipsaw_21,efficiency_21,0.10449463773914315,1887
+XLE,2010–2017,future_whipsaw_21,efficiency_63,0.03514895205278138,1887
+XLE,2010–2017,future_whipsaw_21,sign_persistence_21,0.14678343806713423,1887
+XLE,2010–2017,future_whipsaw_21,sign_persistence_63,-0.14901047731754277,1887
+XLE,2010–2017,future_whipsaw_21,downside_variation_share_21,-0.03570488098853976,1887
+XLE,2010–2017,future_downside_variation_share_21,efficiency_21,-0.002584378109747529,1887
+XLE,2010–2017,future_downside_variation_share_21,efficiency_63,0.016194630792839445,1887
+XLE,2010–2017,future_downside_variation_share_21,sign_persistence_21,-0.03100565255838763,1887
+XLE,2010–2017,future_downside_variation_share_21,sign_persistence_63,-0.0947235065277338,1887
+XLE,2010–2017,future_downside_variation_share_21,downside_variation_share_21,0.1115604102707123,1887
+XLE,2018–2023,aligned_forward_log_return_21,efficiency_21,-0.037298528292688954,1509
+XLE,2018–2023,aligned_forward_log_return_21,efficiency_63,-0.026360428612670933,1509
+XLE,2018–2023,aligned_forward_log_return_21,sign_persistence_21,0.07889053944504729,1509
+XLE,2018–2023,aligned_forward_log_return_21,sign_persistence_63,-0.2593382906044869,1509
+XLE,2018–2023,aligned_forward_log_return_21,downside_variation_share_21,0.06415853064879885,1509
+XLE,2018–2023,future_whipsaw_21,efficiency_21,0.05310535765910533,1509
+XLE,2018–2023,future_whipsaw_21,efficiency_63,0.1947761303462166,1509
+XLE,2018–2023,future_whipsaw_21,sign_persistence_21,0.20571337115827182,1509
+XLE,2018–2023,future_whipsaw_21,sign_persistence_63,-0.18403848006569237,1509
+XLE,2018–2023,future_whipsaw_21,downside_variation_share_21,-0.09625662377923108,1509
+XLE,2018–2023,future_downside_variation_share_21,efficiency_21,0.12291038855997677,1509
+XLE,2018–2023,future_downside_variation_share_21,efficiency_63,-0.005916214301903637,1509
+XLE,2018–2023,future_downside_variation_share_21,sign_persistence_21,0.1345187131445645,1509
+XLE,2018–2023,future_downside_variation_share_21,sign_persistence_63,-0.10086993288301484,1509
+XLE,2018–2023,future_downside_variation_share_21,downside_variation_share_21,-0.024075149369846234,1509
+XLE,2024–2026 (exploratorio),aligned_forward_log_return_21,efficiency_21,0.03400761670939326,709
+XLE,2024–2026 (exploratorio),aligned_forward_log_return_21,efficiency_63,-0.27609743934582126,709
+XLE,2024–2026 (exploratorio),aligned_forward_log_return_21,sign_persistence_21,-0.09228971265308358,709
+XLE,2024–2026 (exploratorio),aligned_forward_log_return_21,sign_persistence_63,-0.2628937730490796,709
+XLE,2024–2026 (exploratorio),aligned_forward_log_return_21,downside_variation_share_21,0.08461346023698321,709
+XLE,2024–2026 (exploratorio),future_whipsaw_21,efficiency_21,-0.26108645421196236,709
+XLE,2024–2026 (exploratorio),future_whipsaw_21,efficiency_63,0.1841720444752473,709
+XLE,2024–2026 (exploratorio),future_whipsaw_21,sign_persistence_21,0.2336820390724988,709
+XLE,2024–2026 (exploratorio),future_whipsaw_21,sign_persistence_63,-0.05143022451877238,709
+XLE,2024–2026 (exploratorio),future_whipsaw_21,downside_variation_share_21,-0.22795668641472594,709
+XLE,2024–2026 (exploratorio),future_downside_variation_share_21,efficiency_21,-0.20922513587292496,709
+XLE,2024–2026 (exploratorio),future_downside_variation_share_21,efficiency_63,0.3858003255679939,709
+XLE,2024–2026 (exploratorio),future_downside_variation_share_21,sign_persistence_21,0.1565832540848991,709
+XLE,2024–2026 (exploratorio),future_downside_variation_share_21,sign_persistence_63,0.3295007192889933,709
+XLE,2024–2026 (exploratorio),future_downside_variation_share_21,downside_variation_share_21,-0.17959834440178152,709
+XLF,2010–2017,aligned_forward_log_return_21,efficiency_21,-0.01403478280494723,1887
+XLF,2010–2017,aligned_forward_log_return_21,efficiency_63,-0.024790631663423178,1887
+XLF,2010–2017,aligned_forward_log_return_21,sign_persistence_21,-0.08039897794926464,1887
+XLF,2010–2017,aligned_forward_log_return_21,sign_persistence_63,0.07819999913812269,1887
+XLF,2010–2017,aligned_forward_log_return_21,downside_variation_share_21,0.021990305626067103,1887
+XLF,2010–2017,future_whipsaw_21,efficiency_21,0.039780292728338565,1887
+XLF,2010–2017,future_whipsaw_21,efficiency_63,0.012615246380538632,1887
+XLF,2010–2017,future_whipsaw_21,sign_persistence_21,-0.1265027091293341,1887
+XLF,2010–2017,future_whipsaw_21,sign_persistence_63,0.10963819995178714,1887
+XLF,2010–2017,future_whipsaw_21,downside_variation_share_21,-0.13675445636633088,1887
+XLF,2010–2017,future_downside_variation_share_21,efficiency_21,-0.06981255084442874,1887
+XLF,2010–2017,future_downside_variation_share_21,efficiency_63,0.13151858352845502,1887
+XLF,2010–2017,future_downside_variation_share_21,sign_persistence_21,0.07509858881641164,1887
+XLF,2010–2017,future_downside_variation_share_21,sign_persistence_63,-0.0882395076959186,1887
+XLF,2010–2017,future_downside_variation_share_21,downside_variation_share_21,-0.030823316340926492,1887
+XLF,2018–2023,aligned_forward_log_return_21,efficiency_21,-0.005358600025924285,1509
+XLF,2018–2023,aligned_forward_log_return_21,efficiency_63,-0.08024300364567521,1509
+XLF,2018–2023,aligned_forward_log_return_21,sign_persistence_21,-0.12300325586713709,1509
+XLF,2018–2023,aligned_forward_log_return_21,sign_persistence_63,0.16129044985754182,1509
+XLF,2018–2023,aligned_forward_log_return_21,downside_variation_share_21,-0.03919501129808324,1509
+XLF,2018–2023,future_whipsaw_21,efficiency_21,-0.0001751018588343374,1509
+XLF,2018–2023,future_whipsaw_21,efficiency_63,0.13489773086168663,1509
+XLF,2018–2023,future_whipsaw_21,sign_persistence_21,0.02522933344796522,1509
+XLF,2018–2023,future_whipsaw_21,sign_persistence_63,-0.026153930288821476,1509
+XLF,2018–2023,future_whipsaw_21,downside_variation_share_21,-0.0447398003849708,1509
+XLF,2018–2023,future_downside_variation_share_21,efficiency_21,0.02564108371975901,1509
+XLF,2018–2023,future_downside_variation_share_21,efficiency_63,-0.05302253382829207,1509
+XLF,2018–2023,future_downside_variation_share_21,sign_persistence_21,-0.1260667041412564,1509
+XLF,2018–2023,future_downside_variation_share_21,sign_persistence_63,-0.05750471199745446,1509
+XLF,2018–2023,future_downside_variation_share_21,downside_variation_share_21,-0.09071819601877734,1509
+XLF,2024–2026 (exploratorio),aligned_forward_log_return_21,efficiency_21,-0.11337468275526025,709
+XLF,2024–2026 (exploratorio),aligned_forward_log_return_21,efficiency_63,0.019757532786325548,709
+XLF,2024–2026 (exploratorio),aligned_forward_log_return_21,sign_persistence_21,0.09400264162976907,709
+XLF,2024–2026 (exploratorio),aligned_forward_log_return_21,sign_persistence_63,0.05664103334334618,709
+XLF,2024–2026 (exploratorio),aligned_forward_log_return_21,downside_variation_share_21,0.11368054002788461,709
+XLF,2024–2026 (exploratorio),future_whipsaw_21,efficiency_21,-0.0002483120866754729,709
+XLF,2024–2026 (exploratorio),future_whipsaw_21,efficiency_63,-0.21268257731983656,709
+XLF,2024–2026 (exploratorio),future_whipsaw_21,sign_persistence_21,0.07098007488247127,709
+XLF,2024–2026 (exploratorio),future_whipsaw_21,sign_persistence_63,-0.06347362118519283,709
+XLF,2024–2026 (exploratorio),future_whipsaw_21,downside_variation_share_21,-0.19224880002597897,709
+XLF,2024–2026 (exploratorio),future_downside_variation_share_21,efficiency_21,0.08310644899410909,709
+XLF,2024–2026 (exploratorio),future_downside_variation_share_21,efficiency_63,-0.2741583476465116,709
+XLF,2024–2026 (exploratorio),future_downside_variation_share_21,sign_persistence_21,0.010929161536019165,709
+XLF,2024–2026 (exploratorio),future_downside_variation_share_21,sign_persistence_63,-0.29659375783095165,709
+XLF,2024–2026 (exploratorio),future_downside_variation_share_21,downside_variation_share_21,-0.15869433748708722,709

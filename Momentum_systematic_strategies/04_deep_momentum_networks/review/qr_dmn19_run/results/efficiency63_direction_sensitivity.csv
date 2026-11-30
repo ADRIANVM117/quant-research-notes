@@ -1,0 +1,121 @@
+asset,period,outcome,model,efficiency63_beta,observations
+GLD,2010–2017,continuation_126_21,Lab11 feature set,-0.15174946899714117,1887
+GLD,2010–2017,continuation_126_21,Lab11 set + momentum 63d,-0.15470327345926393,1887
+GLD,2010–2017,continuation_63_21,Lab11 feature set,-0.03258934635832087,1887
+GLD,2010–2017,continuation_63_21,Lab11 set + momentum 63d,-0.02691232748844896,1887
+GLD,2018–2023,continuation_126_21,Lab11 feature set,-0.0980598292736512,1509
+GLD,2018–2023,continuation_126_21,Lab11 set + momentum 63d,-0.08283696263023528,1509
+GLD,2018–2023,continuation_63_21,Lab11 feature set,-0.13269026365750194,1509
+GLD,2018–2023,continuation_63_21,Lab11 set + momentum 63d,-0.1388281753351246,1509
+GLD,2024–2026 (exploratorio),continuation_126_21,Lab11 feature set,-0.3070030362767624,709
+GLD,2024–2026 (exploratorio),continuation_126_21,Lab11 set + momentum 63d,-0.5516653391661952,709
+GLD,2024–2026 (exploratorio),continuation_63_21,Lab11 feature set,-0.19552846651483946,709
+GLD,2024–2026 (exploratorio),continuation_63_21,Lab11 set + momentum 63d,-0.1253028125742669,709
+IWD,2010–2017,continuation_126_21,Lab11 feature set,-0.04823394976076814,1887
+IWD,2010–2017,continuation_126_21,Lab11 set + momentum 63d,-0.07725963738276234,1887
+IWD,2010–2017,continuation_63_21,Lab11 feature set,-0.05073429485392961,1887
+IWD,2010–2017,continuation_63_21,Lab11 set + momentum 63d,-0.17476168349531862,1887
+IWD,2018–2023,continuation_126_21,Lab11 feature set,-0.18902247860503896,1509
+IWD,2018–2023,continuation_126_21,Lab11 set + momentum 63d,-0.22951824201244764,1509
+IWD,2018–2023,continuation_63_21,Lab11 feature set,-0.12344688905790806,1509
+IWD,2018–2023,continuation_63_21,Lab11 set + momentum 63d,-0.18892360605077269,1509
+IWD,2024–2026 (exploratorio),continuation_126_21,Lab11 feature set,-0.07154961638074109,709
+IWD,2024–2026 (exploratorio),continuation_126_21,Lab11 set + momentum 63d,-0.6254525845608473,709
+IWD,2024–2026 (exploratorio),continuation_63_21,Lab11 feature set,-0.0327481780959067,709
+IWD,2024–2026 (exploratorio),continuation_63_21,Lab11 set + momentum 63d,-0.5383938411486139,709
+IWF,2010–2017,continuation_126_21,Lab11 feature set,-0.030091480481921236,1887
+IWF,2010–2017,continuation_126_21,Lab11 set + momentum 63d,-0.0036246158798184736,1887
+IWF,2010–2017,continuation_63_21,Lab11 feature set,0.09416842349656435,1887
+IWF,2010–2017,continuation_63_21,Lab11 set + momentum 63d,-0.0846380215597028,1887
+IWF,2018–2023,continuation_126_21,Lab11 feature set,-0.30775130489366254,1509
+IWF,2018–2023,continuation_126_21,Lab11 set + momentum 63d,-0.40632710391393545,1509
+IWF,2018–2023,continuation_63_21,Lab11 feature set,-0.21184831162759504,1509
+IWF,2018–2023,continuation_63_21,Lab11 set + momentum 63d,-0.3029456043931653,1509
+IWF,2024–2026 (exploratorio),continuation_126_21,Lab11 feature set,-0.04555220371340681,709
+IWF,2024–2026 (exploratorio),continuation_126_21,Lab11 set + momentum 63d,-0.3161612437272985,709
+IWF,2024–2026 (exploratorio),continuation_63_21,Lab11 feature set,-0.0591944698836169,709
+IWF,2024–2026 (exploratorio),continuation_63_21,Lab11 set + momentum 63d,-0.3276167100193136,709
+IWM,2010–2017,continuation_126_21,Lab11 feature set,-0.051950918852470086,1887
+IWM,2010–2017,continuation_126_21,Lab11 set + momentum 63d,-0.08423674248808707,1887
+IWM,2010–2017,continuation_63_21,Lab11 feature set,-0.05250707104243016,1887
+IWM,2010–2017,continuation_63_21,Lab11 set + momentum 63d,-0.15341249643998006,1887
+IWM,2018–2023,continuation_126_21,Lab11 feature set,-0.11841299095286564,1509
+IWM,2018–2023,continuation_126_21,Lab11 set + momentum 63d,-0.13375980632875054,1509
+IWM,2018–2023,continuation_63_21,Lab11 feature set,-0.062286485706497995,1509
+IWM,2018–2023,continuation_63_21,Lab11 set + momentum 63d,-0.08919581549539138,1509
+IWM,2024–2026 (exploratorio),continuation_126_21,Lab11 feature set,-0.13062028306360213,709
+IWM,2024–2026 (exploratorio),continuation_126_21,Lab11 set + momentum 63d,-0.20794091743830942,709
+IWM,2024–2026 (exploratorio),continuation_63_21,Lab11 feature set,0.027487103687908333,709
+IWM,2024–2026 (exploratorio),continuation_63_21,Lab11 set + momentum 63d,-0.059068955604651224,709
+QQQ,2010–2017,continuation_126_21,Lab11 feature set,-0.13570319352370327,1887
+QQQ,2010–2017,continuation_126_21,Lab11 set + momentum 63d,-0.13171118377212293,1887
+QQQ,2010–2017,continuation_63_21,Lab11 feature set,-0.04100084112601393,1887
+QQQ,2010–2017,continuation_63_21,Lab11 set + momentum 63d,-0.21895007759895627,1887
+QQQ,2018–2023,continuation_126_21,Lab11 feature set,-0.28119636398392817,1509
+QQQ,2018–2023,continuation_126_21,Lab11 set + momentum 63d,-0.35601812094229246,1509
+QQQ,2018–2023,continuation_63_21,Lab11 feature set,-0.1836270207838442,1509
+QQQ,2018–2023,continuation_63_21,Lab11 set + momentum 63d,-0.26617146900216454,1509
+QQQ,2024–2026 (exploratorio),continuation_126_21,Lab11 feature set,-0.14866829667478884,709
+QQQ,2024–2026 (exploratorio),continuation_126_21,Lab11 set + momentum 63d,-0.46323306159764055,709
+QQQ,2024–2026 (exploratorio),continuation_63_21,Lab11 feature set,-0.009012120813432278,709
+QQQ,2024–2026 (exploratorio),continuation_63_21,Lab11 set + momentum 63d,-0.33356048309604086,709
+SHY,2010–2017,continuation_126_21,Lab11 feature set,-0.013380312680112364,1887
+SHY,2010–2017,continuation_126_21,Lab11 set + momentum 63d,-0.1312742403533267,1887
+SHY,2010–2017,continuation_63_21,Lab11 feature set,0.0071084236547867136,1887
+SHY,2010–2017,continuation_63_21,Lab11 set + momentum 63d,-0.14444304038221584,1887
+SHY,2018–2023,continuation_126_21,Lab11 feature set,0.3477946138020315,1509
+SHY,2018–2023,continuation_126_21,Lab11 set + momentum 63d,0.34764740285928236,1509
+SHY,2018–2023,continuation_63_21,Lab11 feature set,0.23879946278584174,1509
+SHY,2018–2023,continuation_63_21,Lab11 set + momentum 63d,0.24080365731450723,1509
+SHY,2024–2026 (exploratorio),continuation_126_21,Lab11 feature set,-0.06751852620081979,709
+SHY,2024–2026 (exploratorio),continuation_126_21,Lab11 set + momentum 63d,0.5156451061246343,709
+SHY,2024–2026 (exploratorio),continuation_63_21,Lab11 feature set,0.114487202145839,709
+SHY,2024–2026 (exploratorio),continuation_63_21,Lab11 set + momentum 63d,-0.5087038841662224,709
+SPY,2010–2017,continuation_126_21,Lab11 feature set,-0.03607620727997373,1887
+SPY,2010–2017,continuation_126_21,Lab11 set + momentum 63d,-0.04666695269560624,1887
+SPY,2010–2017,continuation_63_21,Lab11 feature set,0.07310084194507094,1887
+SPY,2010–2017,continuation_63_21,Lab11 set + momentum 63d,-0.06509907454476017,1887
+SPY,2018–2023,continuation_126_21,Lab11 feature set,-0.3245924620097235,1509
+SPY,2018–2023,continuation_126_21,Lab11 set + momentum 63d,-0.35585064654713205,1509
+SPY,2018–2023,continuation_63_21,Lab11 feature set,-0.2584095036770155,1509
+SPY,2018–2023,continuation_63_21,Lab11 set + momentum 63d,-0.34073682556052143,1509
+SPY,2024–2026 (exploratorio),continuation_126_21,Lab11 feature set,0.05028256055426377,709
+SPY,2024–2026 (exploratorio),continuation_126_21,Lab11 set + momentum 63d,-0.4218166995868677,709
+SPY,2024–2026 (exploratorio),continuation_63_21,Lab11 feature set,0.017694259474547627,709
+SPY,2024–2026 (exploratorio),continuation_63_21,Lab11 set + momentum 63d,-0.42840264491321295,709
+TLT,2010–2017,continuation_126_21,Lab11 feature set,-0.020791112438334224,1887
+TLT,2010–2017,continuation_126_21,Lab11 set + momentum 63d,-0.022226488274609244,1887
+TLT,2010–2017,continuation_63_21,Lab11 feature set,0.021163358206048366,1887
+TLT,2010–2017,continuation_63_21,Lab11 set + momentum 63d,0.02034719675826215,1887
+TLT,2018–2023,continuation_126_21,Lab11 feature set,-0.027221436013962423,1509
+TLT,2018–2023,continuation_126_21,Lab11 set + momentum 63d,-0.025294482299408873,1509
+TLT,2018–2023,continuation_63_21,Lab11 feature set,0.00773413782012408,1509
+TLT,2018–2023,continuation_63_21,Lab11 set + momentum 63d,0.00999909495869957,1509
+TLT,2024–2026 (exploratorio),continuation_126_21,Lab11 feature set,-0.12794036793923663,709
+TLT,2024–2026 (exploratorio),continuation_126_21,Lab11 set + momentum 63d,-0.1320600082766833,709
+TLT,2024–2026 (exploratorio),continuation_63_21,Lab11 feature set,-0.07980095944191062,709
+TLT,2024–2026 (exploratorio),continuation_63_21,Lab11 set + momentum 63d,-0.07660505129524847,709
+XLE,2010–2017,continuation_126_21,Lab11 feature set,0.022156528479263488,1887
+XLE,2010–2017,continuation_126_21,Lab11 set + momentum 63d,0.015270402573879995,1887
+XLE,2010–2017,continuation_63_21,Lab11 feature set,0.0237409095880914,1887
+XLE,2010–2017,continuation_63_21,Lab11 set + momentum 63d,0.01598933037796521,1887
+XLE,2018–2023,continuation_126_21,Lab11 feature set,-0.026360428612670933,1509
+XLE,2018–2023,continuation_126_21,Lab11 set + momentum 63d,-0.07169085866779354,1509
+XLE,2018–2023,continuation_63_21,Lab11 feature set,-0.025844776054966163,1509
+XLE,2018–2023,continuation_63_21,Lab11 set + momentum 63d,-0.058391491853261236,1509
+XLE,2024–2026 (exploratorio),continuation_126_21,Lab11 feature set,-0.27609743934582126,709
+XLE,2024–2026 (exploratorio),continuation_126_21,Lab11 set + momentum 63d,-0.2386989309898001,709
+XLE,2024–2026 (exploratorio),continuation_63_21,Lab11 feature set,-0.24619296275897568,709
+XLE,2024–2026 (exploratorio),continuation_63_21,Lab11 set + momentum 63d,-0.452054586725733,709
+XLF,2010–2017,continuation_126_21,Lab11 feature set,-0.024790631663423178,1887
+XLF,2010–2017,continuation_126_21,Lab11 set + momentum 63d,-0.029623959720216204,1887
+XLF,2010–2017,continuation_63_21,Lab11 feature set,-0.024708692599527526,1887
+XLF,2010–2017,continuation_63_21,Lab11 set + momentum 63d,-0.10436832090842982,1887
+XLF,2018–2023,continuation_126_21,Lab11 feature set,-0.08024300364567521,1509
+XLF,2018–2023,continuation_126_21,Lab11 set + momentum 63d,-0.09643535754324833,1509
+XLF,2018–2023,continuation_63_21,Lab11 feature set,-0.03686459401627818,1509
+XLF,2018–2023,continuation_63_21,Lab11 set + momentum 63d,-0.05815120887596514,1509
+XLF,2024–2026 (exploratorio),continuation_126_21,Lab11 feature set,0.019757532786325548,709
+XLF,2024–2026 (exploratorio),continuation_126_21,Lab11 set + momentum 63d,-0.31133403003961757,709
+XLF,2024–2026 (exploratorio),continuation_63_21,Lab11 feature set,0.09226164177546024,709
+XLF,2024–2026 (exploratorio),continuation_63_21,Lab11 set + momentum 63d,-0.3728079662814537,709

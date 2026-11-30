@@ -1,0 +1,55 @@
+"""Execute Lab 11 and persist either its executed notebook or failure evidence."""
+import json
+import os
+import time
+import traceback
+from datetime import datetime, timezone
+from pathlib import Path
+
+import nbformat
+from nbclient import NotebookClient
+
+ROOT = Path(__file__).resolve().parents[3]
+NOTEBOOK = ROOT / "Momentum_systematic_strategies" / "04_deep_momentum_networks" / "notebooks" / "11_economic_feature_hypotheses.ipynb"
+RUN = ROOT / "Momentum_systematic_strategies" / "04_deep_momentum_networks" / "review" / "qr_dmn18_run"
+RUN.mkdir(parents=True, exist_ok=True)
+RUNTIME = RUN / "jupyter_runtime"
+RUNTIME.mkdir(exist_ok=True)
+os.environ["JUPYTER_RUNTIME_DIR"] = str(RUNTIME)
+
+
+def atomic(path: Path, text: str) -> None:
+    temporary = path.with_name(path.name + ".tmp")
+    temporary.write_text(text, encoding="utf-8")
+    os.replace(temporary, path)
+
+
+def status(state: str, **extra: object) -> None:
+    atomic(RUN / "runner_status.json", json.dumps({"state": state, "timestamp_utc": datetime.now(timezone.utc).isoformat(), "pid": os.getpid(), **extra}, indent=2, default=str))
+
+
+def main() -> int:
+    begun = time.monotonic()
+    status("running", notebook=str(NOTEBOOK.relative_to(ROOT)))
+    notebook = nbformat.read(NOTEBOOK, as_version=4)
+    try:
+        NotebookClient(notebook, timeout=None, kernel_name="python3", resources={"metadata":{"path":str(NOTEBOOK.parent)}}, allow_errors=False).execute()
+        code = [cell for cell in notebook.cells if cell.cell_type == "code"]
+        if not all(cell.execution_count is not None for cell in code):
+            raise RuntimeError("Missing execution count")
+        if any(output.output_type == "error" for cell in code for output in cell.get("outputs", [])):
+            raise RuntimeError("Notebook error output")
+        temporary, final = RUN / "11_economic_feature_hypotheses.executed.tmp.ipynb", RUN / "11_economic_feature_hypotheses.executed.ipynb"
+        nbformat.write(notebook, temporary); os.replace(temporary, final)
+        status("completed", exit_code=0, elapsed_seconds=round(time.monotonic()-begun, 3), executed_notebook=str(final.relative_to(ROOT)))
+        return 0
+    except Exception:
+        atomic(RUN / "error_traceback.txt", traceback.format_exc())
+        temporary, final = RUN / "11_economic_feature_hypotheses.partial.tmp.ipynb", RUN / "11_economic_feature_hypotheses.partial.ipynb"
+        nbformat.write(notebook, temporary); os.replace(temporary, final)
+        status("failed", exit_code=1, elapsed_seconds=round(time.monotonic()-begun, 3), traceback_file="error_traceback.txt")
+        return 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

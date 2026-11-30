@@ -1,0 +1,8 @@
+symbol,common_dates,ratio_min,ratio_median,ratio_max,ratio_std,max_abs_simple_return_difference,float32_price_exact
+SPY,2106,1.0,1.0,1.0,0.0,0.0,True
+QQQ,2106,1.0,1.0,1.0,0.0,0.0,True
+IWM,2107,1.0,1.0,1.0,0.0,0.0,True
+IWD,2107,1.0,1.0,1.0,0.0,0.0,True
+IWF,2107,1.0,1.0,1.0,0.0,0.0,True
+XLE,2106,1.0,1.0,1.0,0.0,0.0,True
+XLF,2107,1.0,1.0,1.0,0.0,0.0,True

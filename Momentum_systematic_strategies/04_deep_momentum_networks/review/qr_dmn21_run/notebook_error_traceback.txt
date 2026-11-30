@@ -1,0 +1,67 @@
+Traceback (most recent call last):
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\jupyter_core\utils\__init__.py", line 154, in wrapped
+    asyncio.get_running_loop()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: no running event loop
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\avazq\OneDrive\Escritorio\cienciadatos\portafolio\quant-research-notes\Momentum_systematic_strategies\04_deep_momentum_networks\review\execute_qr_dmn21_notebook.py", line 21, in main
+    NotebookClient(notebook, timeout=None, kernel_name="python3", resources={"metadata": {"path": str(NOTEBOOK.parent)}}).execute()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\jupyter_core\utils\__init__.py", line 158, in wrapped
+    return loop.run_until_complete(inner)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\nbclient\client.py", line 693, in async_execute
+    async with self.async_setup_kernel(**kwargs):
+               ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\nbclient\client.py", line 648, in async_setup_kernel
+    await self.async_start_new_kernel(**kwargs)
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\nbclient\client.py", line 550, in async_start_new_kernel
+    await ensure_async(self.km.start_kernel(extra_arguments=self.extra_arguments, **kwargs))
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\jupyter_core\utils\__init__.py", line 197, in ensure_async
+    result = await obj
+             ^^^^^^^^^
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\jupyter_client\manager.py", line 96, in wrapper
+    raise e
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\jupyter_client\manager.py", line 87, in wrapper
+    out = await method(self, *args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\jupyter_client\manager.py", line 435, in _async_start_kernel
+    kernel_cmd, kw = await self._async_pre_start_kernel(**kw)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\jupyter_client\manager.py", line 400, in _async_pre_start_kernel
+    kw = await self.provisioner.pre_launch(**kw)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\jupyter_client\provisioning\local_provisioner.py", line 195, in pre_launch
+    km.write_connection_file()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\jupyter_client\connect.py", line 500, in write_connection_file
+    self.connection_file, cfg = write_connection_file(
+                                ~~~~~~~~~~~~~~~~~~~~~^
+        self.connection_file,
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<10 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\jupyter_client\connect.py", line 156, in write_connection_file
+    with secure_write(fname) as f:
+         ~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\jupyter_core\paths.py", line 1070, in secure_write
+    win32_restrict_file_to_user(fname)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\jupyter_core\paths.py", line 630, in win32_restrict_file_to_user
+    win32security.SetFileSecurity(fname, win32security.DACL_SECURITY_INFORMATION, sd)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pywintypes.error: (5, 'SetFileSecurity', 'Acceso denegado.')

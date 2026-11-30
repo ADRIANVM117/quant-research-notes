@@ -1,0 +1,8 @@
+{
+  "state": "completed",
+  "timestamp_utc": "2026-11-29T22:53:17.980552+00:00",
+  "pid": 7384,
+  "exit_code": 0,
+  "elapsed_seconds": 721.363,
+  "executed_notebook": "Momentum_systematic_strategies\\04_deep_momentum_networks\\review\\qr_dmn16_run\\09_training_stability.executed.ipynb"
+}

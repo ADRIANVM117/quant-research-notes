@@ -1,0 +1,80 @@
+Traceback (most recent call last):
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\jupyter_core\utils\__init__.py", line 154, in wrapped
+    asyncio.get_running_loop()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: no running event loop
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\avazq\OneDrive\Escritorio\cienciadatos\portafolio\quant-research-notes\Momentum_systematic_strategies\04_deep_momentum_networks\review\run_qr_dmn17.py", line 36, in main
+    NotebookClient(notebook, timeout=None, kernel_name="python3", resources={"metadata": {"path": str(NOTEBOOK.parent)}}, allow_errors=False).execute()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\jupyter_core\utils\__init__.py", line 158, in wrapped
+    return loop.run_until_complete(inner)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\nbclient\client.py", line 709, in async_execute
+    await self.async_execute_cell(
+        cell, index, execution_count=self.code_cells_executed + 1
+    )
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\nbclient\client.py", line 1062, in async_execute_cell
+    await self._check_raise_for_error(cell, cell_index, exec_reply)
+  File "C:\Users\avazq\AppData\Local\Programs\Python\Python313\Lib\site-packages\nbclient\client.py", line 918, in _check_raise_for_error
+    raise CellExecutionError.from_cell_and_msg(cell, exec_reply_content)
+nbclient.exceptions.CellExecutionError: An error occurred while executing the following cell:
+------------------
+def make_xlf_frame(start):
+    frame = prices.loc[prices.date >= start, ['date','XLF']].rename(columns={'XLF':'price'}).copy()
+    frame['ret_1d'] = frame.price.pct_change()
+    for horizon in (21,63,126): frame[f'mom_{horizon}'] = np.log(frame.price / frame.price.shift(horizon))
+    ret, variance = frame.ret_1d.to_numpy(float), np.full(len(frame), np.nan)
+    first = np.flatnonzero(np.isfinite(ret))[0]; initial = first + WARMUP - 1
+    variance[initial] = np.mean(ret[first:initial + 1] ** 2)
+    for index in range(initial + 1, len(frame)): variance[index] = LAMBDA * variance[index-1] + (1-LAMBDA) * ret[index] ** 2
+    frame['ewma_vol_annual'] = np.sqrt(variance * 252)
+    frame['baseline'] = np.where(frame.mom_126 > 0, np.minimum(1., TARGET / frame.ewma_vol_annual), 0.)
+    frame['return_date'], frame['next_return'] = frame.date.shift(-1), frame.ret_1d.shift(-1)
+    frame['eligible'] = frame[FEATURES].notna().all(axis=1).rolling(LOOKBACK).sum().eq(LOOKBACK) & frame.next_return.notna()
+    # Descriptores causales, no usados por los modelos ya entrenados.
+    frame['sign_persistence_21'] = frame.ret_1d.rolling(21).apply(lambda x: abs(np.mean(np.sign(x))), raw=True)
+    frame['recent_5d'] = np.log(frame.price / frame.price.shift(5))
+    frame['prior_21d'] = np.log(frame.price.shift(5) / frame.price.shift(26))
+    frame['recent_reversal'] = (np.sign(frame.recent_5d) * np.sign(frame.prior_21d) < 0).astype(float)
+    frame['drawdown_63'] = frame.price / frame.price.rolling(63).max() - 1
+    frame['vol_change_21'] = frame.ewma_vol_annual / frame.ewma_vol_annual.shift(21) - 1
+    return frame
+
+frames = {'A':make_xlf_frame(pd.Timestamp('2018-01-02')), 'B':make_xlf_frame(pd.Timestamp('2010-01-04'))}
+columns = ['date','return_date','baseline','next_return',*FEATURES,'sign_persistence_21','recent_5d','prior_21d','recent_reversal','drawdown_63','vol_change_21']
+inputs = pd.concat([frame.loc[frame.eligible, columns].assign(condition_code=key) for key,frame in frames.items()], ignore_index=True).rename(columns={'date':'decision_date'})
+analysis = daily.assign(condition_code=daily.condition.astype(str).str[0]).merge(inputs, on=['condition_code','decision_date','return_date'], how='left', validate='many_to_one')
+assert analysis[FEATURES].notna().all().all()
+tsmom = analysis.loc[analysis.strategy == 'TSMOM', ['condition','seed','return_date','position','baseline']].copy()
+tsmom['model_decision'] = np.isclose(tsmom.position, tsmom.baseline, rtol=0, atol=1e-6)
+analysis = analysis.merge(tsmom[['condition','seed','return_date','model_decision']], on=['condition','seed','return_date'], how='left', validate='many_to_one')
+analysis['effective_correction'] = analysis.position - analysis.baseline
+analysis['baseline_state'] = np.where(analysis.baseline > 0, 'long', 'cash')
+active = analysis.loc[analysis.model_decision].copy()
+assert np.allclose(active.loc[active.strategy == 'TSMOM','effective_correction'], 0, atol=1e-10)
+assert active.groupby(['condition','seed','strategy']).size().nunique() == 1
+reconciliation = pd.DataFrame({'item':['QR-DMN-16 rows','model decisions per strategy','bridge rows per strategy','five inputs complete'],
+    'value':[len(daily), int(active.groupby(['condition','seed','strategy']).size().iloc[0]), int((~analysis.model_decision).sum()/18), bool(analysis[FEATURES].notna().all().all())]})
+display(reconciliation)
+------------------
+
+
+[31m---------------------------------------------------------------------------[39m
+[31mAssertionError[39m                            Traceback (most recent call last)
+[36mCell[39m[36m [39m[32mIn[2][39m[32m, line 33[39m
+[32m     31[39m analysis[[33m'[39m[33mbaseline_state[39m[33m'[39m] = np.where(analysis.baseline > [32m0[39m, [33m'[39m[33mlong[39m[33m'[39m, [33m'[39m[33mcash[39m[33m'[39m)
+[32m     32[39m active = analysis.loc[analysis.model_decision].copy()
+[32m---> [39m[32m33[39m [38;5;28;01massert[39;00m np.allclose(active.loc[active.strategy == [33m'[39m[33mTSMOM[39m[33m'[39m,[33m'[39m[33meffective_correction[39m[33m'[39m], [32m0[39m, atol=[32m1e-10[39m)
+[32m     34[39m [38;5;28;01massert[39;00m active.groupby([[33m'[39m[33mcondition[39m[33m'[39m,[33m'[39m[33mseed[39m[33m'[39m,[33m'[39m[33mstrategy[39m[33m'[39m]).size().nunique() == [32m1[39m
+[32m     35[39m reconciliation = pd.DataFrame({[33m'[39m[33mitem[39m[33m'[39m:[[33m'[39m[33mQR-DMN-16 rows[39m[33m'[39m,[33m'[39m[33mmodel decisions per strategy[39m[33m'[39m,[33m'[39m[33mbridge rows per strategy[39m[33m'[39m,[33m'[39m[33mfive inputs complete[39m[33m'[39m],
+[32m     36[39m     [33m'[39m[33mvalue[39m[33m'[39m:[[38;5;28mlen[39m(daily), [38;5;28mint[39m(active.groupby([[33m'[39m[33mcondition[39m[33m'[39m,[33m'[39m[33mseed[39m[33m'[39m,[33m'[39m[33mstrategy[39m[33m'[39m]).size().iloc[[32m0[39m]), [38;5;28mint[39m((~analysis.model_decision).sum()/[32m18[39m), [38;5;28mbool[39m(analysis[FEATURES].notna().all().all())]})
+
+[31mAssertionError[39m: 
+

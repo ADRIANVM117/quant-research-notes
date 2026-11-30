@@ -1,0 +1,11 @@
+{
+  "condition": "D \u00b7 2010+ / diversified",
+  "cycle": "2026",
+  "status": "completed",
+  "rows": 663,
+  "strategies": [
+    "Feedforward",
+    "LSTM",
+    "TSMOM"
+  ]
+}
