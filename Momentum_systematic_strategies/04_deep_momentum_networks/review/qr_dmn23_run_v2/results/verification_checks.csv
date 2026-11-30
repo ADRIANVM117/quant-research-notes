@@ -1,0 +1,12 @@
+check,result
+frozen panel hashes match,True
+BIL excluded,True
+original paths available,True
+LSTM checkpoints reused without retraining,True
+scale uses only pre-cycle causal forecast volatility,True
+"positions remain in [0,1]",True
+723 returns per policy path,True
+three bridge sessions per path,True
+zero bridge turnover and costs,True
+net identity,True
+attribution identity,True

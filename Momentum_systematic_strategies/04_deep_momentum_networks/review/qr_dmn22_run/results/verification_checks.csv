@@ -1,0 +1,10 @@
+check,result
+frozen panel hashes match,True
+BIL excluded,True
+LSTM paths reused without retraining,True
+XLF excluded from control training,True
+all strategy paths have 723 returns,True
+three bridge sessions per path,True
+zero bridge turnover and costs,True
+net identity,True
+attribution identity,True

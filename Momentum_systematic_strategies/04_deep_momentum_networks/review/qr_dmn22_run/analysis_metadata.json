@@ -1,0 +1,28 @@
+{
+  "panel_hashes": {
+    "main_adjusted_close.parquet": "468a589340512c23aa311816848564f9e1b1ef4a23fca4f374224a0e6d986c9a",
+    "main_simple_returns.parquet": "a424c58e6d30943905e74b693bc4b7848924c74d21ca4eb2b17b3a3739827293",
+    "main_log_returns.parquet": "39c46adac15f9b59b28d034949d173d09e6d9ac82442888e4034fe36c252488e"
+  },
+  "source_lstm_rows": 2169,
+  "controls": [
+    "Constant",
+    "State"
+  ],
+  "lstm_seeds": [
+    42,
+    101,
+    202
+  ],
+  "parameters": {
+    "limit": 0.2,
+    "cost": 0.0005,
+    "epochs": 80,
+    "learning_rate": 0.01
+  },
+  "runtime": {
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "torch": "2.12.0+cpu",
+    "numpy": "2.2.3"
+  }
+}

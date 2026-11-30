@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\avazq\OneDrive\Escritorio\cienciadatos\portafolio\quant-research-notes\Momentum_systematic_strategies\04_deep_momentum_networks\review\run_qr_dmn23.py", line 128, in main
+    assert scaled.groupby(["strategy","seed"]).size().eq(723).all() and not scaled.duplicated(["strategy","seed","return_date"]).any()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

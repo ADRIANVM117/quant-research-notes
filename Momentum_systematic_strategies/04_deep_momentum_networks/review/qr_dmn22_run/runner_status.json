@@ -1,0 +1,7 @@
+{
+  "state": "completed",
+  "timestamp_utc": "2026-11-30T02:16:40.968009+00:00",
+  "exit_code": 0,
+  "controls_trained": 6,
+  "ltm_paths_reused": 3
+}

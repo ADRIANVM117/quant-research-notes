@@ -1,0 +1,10 @@
+check,result
+frozen panel hashes match,True
+BIL excluded,True
+ten approved assets present,True
+prior variance available before same-day return,True
+posterior update uses same-day return after forecast,True
+future outcomes strictly begin t+1,True
+post-cut perturbation leaves pre-cut inputs unchanged,True
+no nonfinite analysis values,True
+fixed 21-lag HAC used for overlapping outcomes,True
