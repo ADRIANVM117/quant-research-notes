@@ -1,0 +1,24 @@
+{
+  "operation": "DMN Operational Bridge 01 — Executable Replay",
+  "candidate": "LSTM chronological seed 101, condition B, XLF transfer",
+  "initial_capital_usd": 10000.0,
+  "execution": {
+    "fill_convention": "next_trading_session_open",
+    "transaction_cost_rate": 0.0005,
+    "commission_usd_per_order": 0.0,
+    "allow_fractional_reference": true,
+    "allow_margin": false,
+    "allow_short": false,
+    "corporate_action_credit": "dividend credited on ex-date to shares held before the open; payment date unavailable in Gold"
+  },
+  "source_paths": {
+    "frozen_panel": "Momentum_systematic_strategies/data/gold_versions/dmn_historical_2010_v1",
+    "gold_xlf": "Momentum_systematic_strategies/data/gold/daily_series/etf/XLF.parquet",
+    "daily_policies": "Momentum_systematic_strategies/04_deep_momentum_networks/review/qr_dmn22_run/results/daily_results.csv",
+    "lstm_daily": "Momentum_systematic_strategies/04_deep_momentum_networks/review/qr_dmn20_run/results/daily_all.csv",
+    "model_log": "Momentum_systematic_strategies/04_deep_momentum_networks/review/qr_dmn20_run/results/model_log.csv",
+    "checkpoint_root": "Momentum_systematic_strategies/04_deep_momentum_networks/review/qr_dmn20_run"
+  },
+  "result_path": "Momentum_systematic_strategies/04_deep_momentum_networks/operational_bridge/results/op_01_executable_replay",
+  "review_path": "Momentum_systematic_strategies/04_deep_momentum_networks/operational_bridge/review/op_01_executable_replay"
+}

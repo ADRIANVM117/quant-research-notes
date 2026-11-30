@@ -1,0 +1,8 @@
+{
+  "signal_date": "2026-11-27",
+  "window_sessions": 63,
+  "baseline_weight": 0.579302182876622,
+  "proposed_adjustment": 0.19839929044246674,
+  "target_weight": 0.7777014733190888,
+  "tolerance": 1e-06
+}

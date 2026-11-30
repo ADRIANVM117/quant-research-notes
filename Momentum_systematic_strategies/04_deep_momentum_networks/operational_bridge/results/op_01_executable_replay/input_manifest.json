@@ -1,0 +1,47 @@
+{
+  "operation": "DMN Operational Bridge 01 \u2014 Executable Replay",
+  "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "numpy": "2.2.3",
+  "pandas": "2.3.1",
+  "polars": "1.44.2",
+  "torch": "2.12.0+cpu",
+  "panel": {
+    "dataset_version": "dmn_historical_2010_v1",
+    "panel_hashes": {
+      "main_adjusted_close.parquet": "468a589340512c23aa311816848564f9e1b1ef4a23fca4f374224a0e6d986c9a",
+      "main_simple_returns.parquet": "a424c58e6d30943905e74b693bc4b7848924c74d21ca4eb2b17b3a3739827293",
+      "main_log_returns.parquet": "39c46adac15f9b59b28d034949d173d09e6d9ac82442888e4034fe36c252488e"
+    },
+    "excluded": [
+      "all conditional_bil_* matrices",
+      "BIL"
+    ]
+  },
+  "xlf_gold_sha256": "52612673ab44bb3e222d5ac208bd3b9dfd0871c2259ff9fb472c59d902f170e0",
+  "data_alignment": {
+    "overlap_sessions": 2233,
+    "ratio_min": 1.0,
+    "ratio_median": 1.0,
+    "ratio_max": 1.0,
+    "ratio_std": 0.0
+  },
+  "trajectory": {
+    "matched_rows": 1446,
+    "max_abs_difference": {
+      "position": 0.0,
+      "costs": 3.3881317890172014e-21
+    }
+  },
+  "result_files": {
+    "checkpoint_manifest.csv": "1e3595125b94722159fdcfb4cd1e243800a51cdbe21034241ec2ec9c23b48a7f",
+    "corporate_actions.csv": "15a056883970ae04a52ed841d05dc7691155be5f0a82040882f7606e174d985d",
+    "daily_replay_all_methods.csv": "f020244ed0593a94b694818b34043ec22debd7891501c344e1530187e4ce03e1",
+    "frozen_target_weights.csv": "e2ef83ee9110afcf8f3f1a84851f638d553b1be6e09b2adb75a898a5c8e20c03",
+    "golden_signal.json": "081cb1f084c4c5c445f33bc481acd9fa6ea35b502a26b402d4b9e1552e066445",
+    "policy_metrics.csv": "ca61c954cc2af536f4c8285a63bf261a71ad27130e71b836d53c5b835bcb2d22",
+    "reconciliation.csv": "e10e963b1e78863015cf79791096433193dd2a78bb091690b95ba899d63123b6",
+    "REPORT.md": "6f2b1605e172a46d58705a71112263382a7a1dfeb94fa235c15bd050c1816e5b",
+    "transactions.csv": "21ef86f67b2b8aaa4867c103edbee3662094930681d2cac6631317ef3579a33e",
+    "verification_checks.csv": "d835d2ca4492d3075975db3fe84fc5e79a1a80cc67737e12af5a87e2c23f5592"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "operation": "DMN Operational Bridge 02 — Daily Shadow Runner",
+  "asset": "XLF",
+  "mode": "LOCAL_EOD_ADAPTER_ONLY",
+  "prospective_start_after": "2026-11-27",
+  "initial_capital_usd": 10000.0,
+  "execution": {
+    "fill_convention": "next_trading_session_open",
+    "transaction_cost_rate": 0.0005,
+    "commission_usd_per_order": 0.0,
+    "integer_shares": true,
+    "allow_margin": false,
+    "allow_short": false,
+    "corporate_action_credit": "dividend credited on ex-date to shares held before the opening fill; Gold does not contain payment date"
+  },
+  "models": {
+    "LSTM_101": {"checkpoint_seed": 101, "checkpoint_cycle": 2026},
+    "LSTM_42": {"checkpoint_seed": 42, "checkpoint_cycle": 2026},
+    "Constant": {"constant_adjustment": 0.1170022264122963, "source_cycle": 2026},
+    "TSMOM": {"baseline_only": true}
+  },
+  "source_paths": {
+    "frozen_panel": "Momentum_systematic_strategies/data/gold_versions/dmn_historical_2010_v1",
+    "gold_xlf": "Momentum_systematic_strategies/data/gold/daily_series/etf/XLF.parquet",
+    "checkpoint_root": "Momentum_systematic_strategies/04_deep_momentum_networks/review/qr_dmn20_run",
+    "frozen_targets": "Momentum_systematic_strategies/04_deep_momentum_networks/operational_bridge/results/op_01_executable_replay/frozen_target_weights.csv",
+    "control_parameters": "Momentum_systematic_strategies/04_deep_momentum_networks/review/qr_dmn22_run/results/control_parameters.csv"
+  },
+  "result_path": "Momentum_systematic_strategies/04_deep_momentum_networks/operational_bridge/results/op_02_daily_shadow",
+  "review_path": "Momentum_systematic_strategies/04_deep_momentum_networks/operational_bridge/review/op_02_daily_shadow"
+}

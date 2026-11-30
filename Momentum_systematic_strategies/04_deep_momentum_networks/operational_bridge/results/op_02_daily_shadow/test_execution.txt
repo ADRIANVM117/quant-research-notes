@@ -1,0 +1,14 @@
+test_cash_never_negative_at_full_target (test_ledger.LedgerTests.test_cash_never_negative_at_full_target) ... ok
+test_integer_rounding_and_dividend_credit (test_ledger.LedgerTests.test_integer_rounding_and_dividend_credit) ... ok
+test_new_target_only_participates_after_next_open (test_ledger.LedgerTests.test_new_target_only_participates_after_next_open) ... ok
+test_split_applies_to_overnight_position_before_open (test_ledger.LedgerTests.test_split_applies_to_overnight_position_before_open) ... ok
+test_lstm_101_and_controls_match_three_frozen_dates (test_shadow.FrozenParityTests.test_lstm_101_and_controls_match_three_frozen_dates) ... ok
+test_historical_fixture_is_idempotent_and_recovers_after_restart (test_shadow.ShadowContractTests.test_historical_fixture_is_idempotent_and_recovers_after_restart) ... ok
+test_missing_fill_session_halts_instead_of_fabricating_a_fill (test_shadow.ShadowContractTests.test_missing_fill_session_halts_instead_of_fabricating_a_fill) ... ok
+test_preliminary_snapshot_is_rejected (test_shadow.ShadowContractTests.test_preliminary_snapshot_is_rejected) ... ok
+test_shadow_modules_do_not_embed_network_or_broker_clients (test_shadow.ShadowContractTests.test_shadow_modules_do_not_embed_network_or_broker_clients) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.887s
+
+OK

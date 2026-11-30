@@ -1,0 +1,10 @@
+check,passed,detail
+four policies with 723 frozen target rows,True,"{'Constant': 723, 'LSTM_101': 723, 'LSTM_42': 723, 'TSMOM': 723}"
+unique target by policy and return date,True,
+every signal precedes its next-session fill,True,signal_date < return_date for every frozen target
+three bridge sessions per policy,True,"{'Constant': 3, 'LSTM_101': 3, 'LSTM_42': 3, 'TSMOM': 3}"
+next-open replay has 723 rows per policy/method,True,"{('Constant', 'fractional_events'): 723, ('Constant', 'fractional_no_events'): 723, ('Constant', 'integer_events'): 723, ('LSTM_101', 'fractional_events'): 723, ('LSTM_101', 'fractional_no_events'): 723, ('LSTM_101', 'integer_events'): 723, ('LSTM_42', 'fractional_events'): 723, ('LSTM_42', 'fractional_no_events'): 723, ('LSTM_42', 'integer_events'): 723, ('TSMOM', 'fractional_events'): 723, ('TSMOM', 'fractional_no_events'): 723, ('TSMOM', 'integer_events'): 723}"
+no negative cash or shares,True,
+no duplicated replay operations,True,
+golden LSTM 101 signal,True,"{""signal_date"": ""2026-11-27"", ""window_sessions"": 63, ""baseline_weight"": 0.579302182876622, ""proposed_adjustment"": 0.19839929044246674, ""target_weight"": 0.7777014733190888, ""tolerance"": 1e-06}"
+LSTM frozen trajectory reconciles with Lab 20,True,"{""matched_rows"": 1446, ""max_abs_difference"": {""position"": 0.0, ""costs"": 3.3881317890172014e-21}}"

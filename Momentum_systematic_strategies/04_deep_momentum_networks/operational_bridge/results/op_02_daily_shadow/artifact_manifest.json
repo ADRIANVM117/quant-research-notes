@@ -1,0 +1,24 @@
+{
+  "operation": "DMN Operational Bridge 02 \u2014 Daily Shadow Runner",
+  "mode": "LOCAL_EOD_ADAPTER_ONLY",
+  "prospective_start_after": "2026-11-27",
+  "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "panel": {
+    "dataset_version": "dmn_historical_2010_v1",
+    "panel_hashes": {
+      "main_adjusted_close.parquet": "468a589340512c23aa311816848564f9e1b1ef4a23fca4f374224a0e6d986c9a",
+      "main_simple_returns.parquet": "a424c58e6d30943905e74b693bc4b7848924c74d21ca4eb2b17b3a3739827293",
+      "main_log_returns.parquet": "39c46adac15f9b59b28d034949d173d09e6d9ac82442888e4034fe36c252488e"
+    },
+    "excluded": [
+      "all conditional_bil_* matrices",
+      "BIL"
+    ]
+  },
+  "artifact_files": {
+    "deployment_artifacts.csv": "092ab076ea87ada8342322933b4272c0ed0ae614faecce9fe05775da1f6786aa",
+    "parity_checks.csv": "8a6880f5b1680c417176499e288b6d6506a0445f2ee5cfc026fb53a642bbfb08",
+    "READINESS.md": "958ad8a31e1168b74dab93734ea51586a508d87c4edd4557a5d927e0ebc9a4bc",
+    "test_execution.txt": "acd2e076764e3e828605925dc5a108a1b2d396c13e4a859cd90acfcbec171a81"
+  }
+}
