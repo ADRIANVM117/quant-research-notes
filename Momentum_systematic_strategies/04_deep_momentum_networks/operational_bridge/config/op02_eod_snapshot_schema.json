@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OP-02 local final EOD snapshot",
+  "type": "object",
+  "required": ["schema_version", "asset", "status", "provider", "provider_version", "received_at", "final_available_at", "sessions"],
+  "properties": {
+    "schema_version": {"const": "op02_eod_snapshot_v1"},
+    "asset": {"const": "XLF"},
+    "status": {"const": "FINAL"},
+    "provider": {"type": "string", "minLength": 1},
+    "provider_version": {"type": "string", "minLength": 1},
+    "received_at": {"type": "string", "format": "date-time"},
+    "final_available_at": {"type": "string", "format": "date-time"},
+    "sessions": {
+      "type": "array",
+      "minItems": 189,
+      "items": {
+        "type": "object",
+        "required": ["session_date", "market_session", "open", "high", "low", "close", "adjusted_close"],
+        "properties": {
+          "session_date": {"type": "string", "format": "date"},
+          "market_session": {"const": true},
+          "open": {"type": "number", "exclusiveMinimum": 0},
+          "high": {"type": "number", "exclusiveMinimum": 0},
+          "low": {"type": "number", "exclusiveMinimum": 0},
+          "close": {"type": "number", "exclusiveMinimum": 0},
+          "adjusted_close": {"type": "number", "exclusiveMinimum": 0},
+          "dividend_amount": {"type": "number", "minimum": 0},
+          "split_coefficient": {"type": "number", "exclusiveMinimum": 0}
+        }
+      }
+    }
+  }
+}
