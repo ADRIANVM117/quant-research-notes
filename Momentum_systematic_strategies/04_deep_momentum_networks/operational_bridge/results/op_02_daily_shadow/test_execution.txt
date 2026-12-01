@@ -9,6 +9,6 @@ test_preliminary_snapshot_is_rejected (test_shadow.ShadowContractTests.test_prel
 test_shadow_modules_do_not_embed_network_or_broker_clients (test_shadow.ShadowContractTests.test_shadow_modules_do_not_embed_network_or_broker_clients) ... ok
 
 ----------------------------------------------------------------------
-Ran 9 tests in 0.887s
+Ran 9 tests in 1.043s
 
 OK
