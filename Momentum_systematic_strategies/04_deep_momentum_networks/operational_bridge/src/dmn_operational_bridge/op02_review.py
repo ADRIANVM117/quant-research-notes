@@ -64,6 +64,11 @@ def build(config_path: Path) -> Path:
             {"cycle": cycle, "policy": "LSTM_101", "signal_date": original.decision_date.date().isoformat(), "expected_target": float(original.position), "observed_target": signal.target_weight, "absolute_difference": abs(float(original.position) - signal.target_weight), "passed": abs(float(original.position) - signal.target_weight) <= 1e-6},
             {"cycle": cycle, "policy": "TSMOM", "signal_date": original.decision_date.date().isoformat(), "expected_target": float(tsmom.position), "observed_target": controls["TSMOM"].target_weight, "absolute_difference": abs(float(tsmom.position) - controls["TSMOM"].target_weight), "passed": abs(float(tsmom.position) - controls["TSMOM"].target_weight) <= 1e-6},
         ])
+    golden_checkpoint, golden_relative = checkpoint_path(root, config, "LSTM_101")
+    golden = infer_lstm("LSTM_101", prices.loc[:"2026-11-27", "XLF"], golden_checkpoint, golden_relative)
+    rows.append({"cycle": 2026, "policy": "LSTM_101_golden", "signal_date": "2026-11-27", "expected_target": .777701464378392,
+                 "observed_target": golden.target_weight, "absolute_difference": abs(golden.target_weight - .777701464378392),
+                 "passed": abs(golden.target_weight - .777701464378392) <= 1e-6})
     parity = pd.DataFrame(rows)
     if not parity.passed.all():
         raise ValueError("Frozen-policy parity failed")

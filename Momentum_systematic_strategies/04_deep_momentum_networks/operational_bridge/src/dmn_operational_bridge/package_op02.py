@@ -23,7 +23,7 @@ def build(config_path: Path) -> Path:
     archive_path = review / "DMN-OP-02-daily-shadow-review.zip"
     if archive_path.exists():
         raise FileExistsError(f"Refusing to overwrite {archive_path}")
-    include = [bridge / "README.md", bridge / "run_op02.py", bridge / "config", bridge / "src", bridge / "tests", result]
+    include = [bridge / "README.md", bridge / "run_op02.py", bridge / "run_shadow.py", bridge / "config", bridge / "src", bridge / "tests", result]
     hashes = {}
     with zipfile.ZipFile(archive_path, "w", zipfile.ZIP_DEFLATED) as archive:
         for item in include:
@@ -34,7 +34,7 @@ def build(config_path: Path) -> Path:
                 hashes[relative] = sha256(file)
         manifest = {"operation": config["operation"], "python": sys.version, "files": hashes,
                     "excluded": ["EOD snapshots", "SQLite shadow ledger", "Gold/parquet", "checkpoints", "credentials", ".env"],
-                    "commands": ["python run_op02.py", "python -m dmn_operational_bridge.shadow status", "python -m dmn_operational_bridge.shadow signals"]}
+                    "commands": ["python run_op02.py", "python run_shadow.py status", "python run_shadow.py signals"]}
         archive.writestr("REVIEW_MANIFEST.json", json.dumps(manifest, indent=2))
     with zipfile.ZipFile(archive_path) as archive:
         if archive.testzip() is not None or any("\\" in name for name in archive.namelist()):
