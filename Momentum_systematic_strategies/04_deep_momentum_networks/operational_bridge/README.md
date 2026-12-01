@@ -25,6 +25,9 @@ son supuestos de investigación, no tarifas verificadas de IBKR.
 snapshot local de XLF ya marcado como final por un proveedor externo. Valida su
 hash, timestamps de disponibilidad, OHLC, `adjusted_close` y eventos antes de
 calcular las cuatro políticas congeladas: LSTM 101, LSTM 42, Constant y TSMOM.
+El contrato declarativo es `config/op02_eod_snapshot_schema.json`: el snapshot
+incluye historial ordenado de al menos 189 sesiones, identificador/versionado
+del proveedor y las horas con zona horaria de recepción y finalización.
 
 La señal generada tras el cierre de `t` queda `PENDING`; sólo puede rellenarse
 al `open` observado de la siguiente sesión. El ledger SQLite es transaccional,
@@ -42,21 +45,21 @@ Procesar una sesión nueva —requiere un snapshot local con esquema
 corte prospectivo congelado:
 
 ```powershell
-python -m dmn_operational_bridge.shadow process --snapshot ruta/al/snapshot.json
+python run_shadow.py process --snapshot ruta/al/snapshot.json
 ```
 
 Consultar estado y señales pendientes:
 
 ```powershell
-python -m dmn_operational_bridge.shadow status
-python -m dmn_operational_bridge.shadow signals
+python run_shadow.py status
+python run_shadow.py signals
 ```
 
 Suspender manualmente y reanudar después de revisión humana:
 
 ```powershell
-python -m dmn_operational_bridge.shadow halt
-python -m dmn_operational_bridge.shadow resume
+python run_shadow.py halt
+python run_shadow.py resume
 ```
 
 La recuperación consiste en conservar el mismo `results/op_02_daily_shadow/shadow.sqlite`, corregir o aportar el snapshot final faltante y revisar `audit_events` antes de `resume`. Si falta la apertura necesaria para un fill pendiente, el proceso entra en `HALTED`: nunca fabrica un precio o una operación.
