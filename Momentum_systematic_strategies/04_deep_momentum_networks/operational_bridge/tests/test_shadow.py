@@ -107,6 +107,11 @@ class FrozenParityTests(unittest.TestCase):
             if cycle == 2026:
                 expected = targets.loc[(targets.policy == "Constant") & (targets.decision_date == row.decision_date)].iloc[0]
                 self.assertAlmostEqual(controls["Constant"].target_weight, float(expected.position), places=6)
+        checkpoint = ROOT / "Momentum_systematic_strategies/04_deep_momentum_networks/review/qr_dmn20_run/checkpoints/lstm_cronologica_cycle_2026_seed_101.pt"
+        golden = infer_lstm("LSTM_101", panel.loc[:"2026-11-27", "XLF"], checkpoint, checkpoint.relative_to(ROOT).as_posix())
+        self.assertAlmostEqual(golden.baseline_weight, .579302182876622, places=6)
+        self.assertAlmostEqual(golden.proposed_adjustment, .19839928150177003, places=6)
+        self.assertAlmostEqual(golden.target_weight, .777701464378392, places=6)
 
 
 if __name__ == "__main__":
