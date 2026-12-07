@@ -13,3 +13,9 @@
 
 
 ### El laboratorio tendría tres partes.
+
+A. Pricing: valorar un bono utilizando sus flujos contractuales y factores de descuento consistentes con las convenciones de la curva.
+$  P=\sum_{i=1}^{n}CF_iD(0,T_i) $ 
+
+B. Risk: medir cómo cambia su precio ante movimientos en tasas.
+$  \Delta P\approx -P D_{\mathrm{mod}}\Delta_y $ 
