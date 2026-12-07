@@ -19,3 +19,11 @@ $  P=\sum_{i=1}^{n}CF_iD(0,T_i) $
 
 B. Risk: medir cómo cambia su precio ante movimientos en tasas.
 $  \Delta P\approx -P D_{\mathrm{mod}}\Delta_y $ 
+
+Por ejemplo, si un portafolio de bonos vale $1,000,000 y su duración modificada es 4.5, un incremento paralelo de 25 puntos básicos produciría una pérdida aproximada de $11,250, ignorando convexidad y otros efectos.
+
+C. Model Validation: comparar las sensibilidades aproximadas con una revaluación completa ante diferentes shocks.
+
+Esto demostraría  utilidad al  construir un valorador, implementar métricas de riesgo y comprobar numéricamente sus resultados.
+
+Y aquí se conecta con el motor: podríamos incorporar posteriormente esas sensibilidades como diagnósticos de exposición a tasas, sin modificar el núcleo de Entropy Pooling o CVaR.
