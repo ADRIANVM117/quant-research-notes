@@ -9,3 +9,7 @@
 
 --- 
 
+> Utilizaríamos la curva nominal estimada de la Reserva Federal, que publica tasas cero cupón, par y forward derivadas de bonos del Tesoro estadounidense. Es una fuente pública real, aunque sus curvas son estimaciones de investigación y no cotizaciones ejecutables.
+
+
+### El laboratorio tendría tres partes.
