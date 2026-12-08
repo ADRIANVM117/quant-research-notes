@@ -1,0 +1,33 @@
+{
+  "manifest_schema_version": "1.0",
+  "dataset": "Federal Reserve Nominal Yield Curve",
+  "raw_file": "data/raw/feds200628.csv",
+  "source_url": "https://www.federalreserve.gov/data/yield-curve-tables/feds200628.csv",
+  "source_documentation_url": "https://www.federalreserve.gov/data/nominal-yield-curve.htm",
+  "retrieved_at_utc": "2026-12-07T17:38:33.9625557Z",
+  "sha256": "87E048DDCD2633558A3C8C0E20F6D9559F2C88299CC40FFE9D31A1C7B59C13B2",
+  "bytes": 16682810,
+  "source_version_or_vintage": "Current CSV vintage served by the Federal Reserve at retrieval; no separate version identifier is present in the CSV.",
+  "source_status": "Federal Reserve staff research product, not an official statistical release; subject to delay, revision, or methodological changes.",
+  "series": {
+    "selected": "SVENY01 through SVENY10",
+    "definition": "Nominal Treasury zero-coupon yields, continuously compounded, expressed in percent."
+  },
+  "raw_coverage": {
+    "first_date": "1961-06-14",
+    "last_date": "2026-11-27",
+    "data_rows": 17078,
+    "complete_rows_sveny01_to_sveny10": 13791,
+    "complete_rows_from_2018_01_02": 2226
+  },
+  "selected_observation": {
+    "date": "2026-11-27",
+    "selection_rule": "Latest row available in this RAW snapshot on or after 2018-01-02 with numeric values for every series SVENY01 through SVENY10.",
+    "sveny_percent": {
+      "SVENY01": 4.6175,
+      "SVENY02": 4.6269,
+      "SVENY05": 4.7228,
+      "SVENY10": 4.9847
+    }
+  }
+}
