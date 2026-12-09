@@ -24,6 +24,10 @@ Cada laboratorio sigue este ciclo: Concepto → Matemáticas → Implementación
 
 El autor realiza derivaciones, implementaciones, experimentos y conclusiones. La IA actúa como tutor, revisor y auditor, pero no implementa automáticamente las soluciones. No se promueve código a src/ antes de comprenderlo y validarlo en su laboratorio correspondiente.
 
+### Shared ingestion infrastructure
+
+Lab 00 es una excepción limitada: la capa src/ingest/ centraliza adquisición explícita y lectura offline de datos para que los Labs 01–07 se concentren en trabajo científico propio. Esta infraestructura no implementa pricing, construcción de curvas, sensibilidades, optimización ni modelos; sus snapshots RAW y manifiestos conservan procedencia y reproducibilidad.
+
 ## Incremental Research Roadmap
 
 | Lab | Objetivo y problema financiero | Matemáticas y experimentos | Entregable y aceptación | Dependencia y limitaciones |
@@ -54,13 +58,15 @@ Las tasas Treasury par no son tasas spot. SOFR overnight y Treasury yields no co
     notebooks/
     ├── 01_Bond_Pricing_and_Yield_Curves.ipynb  # antecedente histórico preservado
     └── labs/
+        ├── 00_Market_Data_Acquisition.ipynb  # infraestructura transversal
         └── 01_Curve_Construction_and_Pricing.ipynb  # guía vacía para implementación manual
     data/
     ├── raw/          # datos locales ignorados por Git
     └── manifests/    # procedencia versionable
     fuentes/
     └── Interest_Rate_Risk_Scenario_Revaluation_Lab_Charter_v0.1.md
-    src/              # vacío hasta código comprendido y validado
+    src/
+    └── ingest/       # adquisición explícita y lectores offline compartidos
 
 La notebook histórica de bond pricing permanece intacta como antecedente. El Research Charter v0.1 se conserva como documento histórico del alcance inicial; este README define el roadmap vigente.
 
