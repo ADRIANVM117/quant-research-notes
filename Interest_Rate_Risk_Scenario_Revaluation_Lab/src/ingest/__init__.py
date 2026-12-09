@@ -5,7 +5,7 @@ from .thetadata_rates import (
     THETADATA_RATE_SYMBOLS,
     acquire_thetadata_eod_snapshot,
     normalize_thetadata_rows,
-    read_thetadata_csv_snapshot,
+    read_thetadata_sdk_snapshot,
 )
 
 __all__ = [
@@ -13,6 +13,6 @@ __all__ = [
     "acquire_thetadata_eod_snapshot",
     "load_gsw_rates",
     "normalize_thetadata_rows",
-    "read_thetadata_csv_snapshot",
+    "read_thetadata_sdk_snapshot",
     "verify_gsw_snapshot",
 ]

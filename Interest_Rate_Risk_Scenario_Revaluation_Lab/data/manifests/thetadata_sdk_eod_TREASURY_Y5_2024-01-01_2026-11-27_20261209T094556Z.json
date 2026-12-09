@@ -1,0 +1,21 @@
+{
+  "bytes": 9308,
+  "columns": [
+    "created",
+    "rate"
+  ],
+  "parameters": {
+    "end_date": "2026-11-27",
+    "start_date": "2024-01-01",
+    "symbol": "TREASURY_Y5"
+  },
+  "rate_unit_from_provider": "percent (1.25 means 1.25%)",
+  "raw_definition": "DataFrame decoded by the SDK, preserved as Parquet; not the original binary gRPC payload.",
+  "raw_file": "C:\\Users\\avazq\\OneDrive\\Escritorio\\cienciadatos\\portafolio\\quant-research-notes\\Interest_Rate_Risk_Scenario_Revaluation_Lab\\data\\raw\\thetadata\\thetadata_sdk_eod_TREASURY_Y5_2024-01-01_2026-11-27_20261209T094556Z.parquet",
+  "retrieved_at_utc": "2026-12-09T09:45:56.320567+00:00",
+  "rows": 1062,
+  "sha256": "689fbdd17bc8dbe09b5a167213b8bb7feaec492642f5c7dfbd6c4a647d72df27",
+  "snapshot_id": "thetadata_sdk_eod_TREASURY_Y5_2024-01-01_2026-11-27_20261209T094556Z",
+  "source": "ThetaData Python SDK interest_rate_history_eod",
+  "transport": "SDK authentication over HTTPS; data request over gRPC"
+}

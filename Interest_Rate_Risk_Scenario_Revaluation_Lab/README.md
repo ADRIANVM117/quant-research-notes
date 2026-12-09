@@ -44,7 +44,7 @@ Lab 00 es una excepción limitada: la capa src/ingest/ centraliza adquisición e
 
 Fuentes previstas y sujetas a verificación de esquema, cobertura, unidades y convenciones:
 
-1. **ThetaData Interest Rates**: fuente prevista de tasas Treasury y SOFR.
+1. **ThetaData Interest Rates**: tasas Treasury y SOFR adquiribles mediante el SDK de Python (autenticación HTTPS y consulta gRPC, sin Theta Terminal). Cada custodia local conserva el DataFrame decodificado por el SDK en `data/raw/` y un manifiesto versionable con parámetros, hash y esquema; no se afirma conservar el payload binario gRPC original.
 2. **Federal Reserve Gürkaynak–Sack–Wright**: referencia histórica ya presente para curvas cero cupón estimadas.
 3. **FRED u otras fuentes verificadas**: posibles proxies de spreads crediticios.
 4. **Cotizaciones OIS, swaps y swaptions**: necesarias para extensiones concretas de valoración y calibración.
